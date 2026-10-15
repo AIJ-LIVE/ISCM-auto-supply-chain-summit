@@ -2,7 +2,6 @@ import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
 import Welcome from "@/components/Welcome";
-import Spectrum from "@/components/Spectrum";
 import Tracks from "@/components/Tracks";
 import Attend from "@/components/Attend";
 import Speakers from "@/components/Speakers";
@@ -24,7 +23,6 @@ export default function Home() {
         <Hero />
         <Stats caption="The 4th edition in numbers" />
         <Welcome />
-        <Spectrum />
         <Tracks />
         <Attend />
         <Speakers />

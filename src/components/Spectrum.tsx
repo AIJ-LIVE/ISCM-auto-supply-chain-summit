@@ -3,9 +3,11 @@ import SectionHead from "./SectionHead";
 import { PILLAR_ICONS } from "./Icons";
 import { SPECTRUM, EVENT } from "@/lib/content";
 
-export default function Spectrum() {
+// `bg` lets the host page keep its section bands alternating (home used the body bg).
+export default function Spectrum({ bg = "" }: { bg?: string }) {
   return (
-    <section id="spectrum" className="container-x scroll-mt-20 py-16 md:py-24">
+    <section id="spectrum" className={`scroll-mt-20 py-16 md:py-24 ${bg}`}>
+      <div className="container-x">
       <Reveal>
         <SectionHead
           eyebrow={`ASCS ${EVENT.year} Event Spectrum`}
@@ -41,6 +43,7 @@ export default function Spectrum() {
             </Reveal>
           );
         })}
+        </div>
       </div>
     </section>
   );

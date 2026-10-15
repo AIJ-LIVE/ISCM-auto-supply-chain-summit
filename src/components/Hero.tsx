@@ -24,13 +24,11 @@ export default function Hero() {
           <span>Pune, India</span>
         </div>
 
-        <h1 className="font-display mt-8 max-w-[18ch] text-[2.2rem] leading-[1.08] font-semibold tracking-[-0.02em] text-ink sm:text-[2.8rem] md:text-[3.5rem] lg:text-[4rem]">
-          Where India&rsquo;s <span className="gradient-text">Auto Supply Chain</span> leaders meet
+        <h1 className="font-display mt-8 max-w-[16ch] text-[2.4rem] leading-[1.06] font-semibold tracking-[-0.02em] text-ink sm:text-[3rem] md:text-[3.8rem] lg:text-[4.4rem]">
+          One day. The entire <span className="gradient-text">auto supply chain</span>.
         </h1>
 
-        <p className="mt-5 max-w-xl text-[15px] text-ink-2 md:text-base">{EVENT.tagline}</p>
-
-        <div className="mt-6 flex items-center gap-3 rounded-full border border-line-strong bg-surface/60 py-2 pl-4 pr-2">
+        <div className="mt-8 flex items-center gap-3 rounded-full border border-line-strong bg-surface/60 py-2 pl-4 pr-2">
           <span className="eyebrow">Theme {EVENT.year}</span>
           <span className="font-display rounded-full bg-ink px-4 py-1.5 text-[15px] font-semibold text-bg md:text-base">
             Redefining Supply Chain <span className="text-magenta">Success</span>
@@ -41,27 +39,10 @@ export default function Hero() {
           <Countdown target={EVENT.start} />
         </div>
 
-        <div className="mt-10 flex flex-wrap justify-center gap-2.5">
+        <div className="mt-10 flex justify-center">
           <Button href={LINKS.register} size="lg">
             Book Your Slot <Arrow />
           </Button>
-          <Button href={LINKS.partner} variant="secondary" size="lg">
-            Partner with Us
-          </Button>
-          <Button href={LINKS.speak} variant="secondary" size="lg">
-            Speak at the Summit
-          </Button>
-        </div>
-        <div className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-[13.5px]">
-          <a href={LINKS.report} className="text-ink-2 underline decoration-line-strong underline-offset-4 transition hover:text-ink hover:decoration-ink">
-            Request the 2026 Event Report
-          </a>
-          <a href={LINKS.enquiry} className="text-ink-2 underline decoration-line-strong underline-offset-4 transition hover:text-ink hover:decoration-ink">
-            Enquiry
-          </a>
-          <a href={LINKS.calendar} className="text-ink-2 underline decoration-line-strong underline-offset-4 transition hover:text-ink hover:decoration-ink">
-            Add to calendar
-          </a>
         </div>
 
         <a href="#stats" aria-label="Scroll to content" className="mt-14 text-ink-2 transition hover:text-ink">

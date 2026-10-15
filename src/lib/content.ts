@@ -48,7 +48,6 @@ export const NAV = [
     items: [
       { label: "About the summit", href: "/#about" },
       { label: "2026 in numbers", href: "/#stats" },
-      { label: "Event spectrum", href: "/#spectrum" },
       { label: "Who will attend", href: "/#attend" },
     ],
   },
@@ -77,6 +76,7 @@ export const NAV = [
     label: "Partners",
     items: [
       { label: "Our partners", href: "/#partners" },
+      { label: "Event spectrum", href: "/partners#spectrum" },
       { label: "Why partner", href: "/partners" },
       { label: "Enquire about partnering", href: "/partners#enquire" },
     ],

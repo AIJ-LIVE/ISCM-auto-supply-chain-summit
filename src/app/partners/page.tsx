@@ -5,6 +5,7 @@ import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import SectionHead from "@/components/SectionHead";
 import Button, { Arrow } from "@/components/Button";
+import Spectrum from "@/components/Spectrum";
 import { LogoTile, CompanyMarquee } from "@/components/Partners";
 import { PARTNER_TIERS, PARTNER_BENEFITS, SENIORITY, CONTACT, EVENT } from "@/lib/content";
 
@@ -31,6 +32,8 @@ export default function PartnersPage() {
             </Button>
           </div>
         </PageHeader>
+
+        <Spectrum bg="bg-surface" />
 
         <section className="bg-bg py-16 md:py-24">
           <div className="container-x">
