@@ -1,15 +1,15 @@
 import Button, { Arrow } from "./Button";
 import Countdown from "./Countdown";
 import Strips from "./Strips";
-import HeroVideo from "./HeroVideo";
+import HeroSlideshow from "./HeroSlideshow";
 import { EVENT, LINKS } from "@/lib/content";
 
 export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-bg">
-      {/* background video, low opacity */}
-      <HeroVideo />
-      <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-bg/70 via-bg/30 to-bg" />
+      {/* background slideshow, low opacity */}
+      <HeroSlideshow />
+      <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-bg/75 via-bg/55 to-bg" />
       <div
         aria-hidden
         className="pointer-events-none absolute left-1/2 top-1/3 h-[520px] w-[760px] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-20 blur-3xl"

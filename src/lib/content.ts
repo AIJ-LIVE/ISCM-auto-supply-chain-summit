@@ -569,6 +569,18 @@ export const SOCIAL_REACH = [
   { value: "50+", label: "Reposts" },
 ];
 
+// Hero backdrop slideshow — photos from the 4th edition (ISCM Forums).
+export const HERO_SLIDES = [
+  { src: "/img/hero/01.jpg" },
+  { src: "/img/hero/02.jpg" },
+  { src: "/img/hero/03.jpg" },
+  { src: "/img/hero/04.jpg" },
+  { src: "/img/hero/05.jpg" },
+  { src: "/img/hero/06.jpg" },
+  { src: "/img/hero/07.jpg" },
+  { src: "/img/hero/08.jpg" },
+];
+
 export const GALLERY = [
   { src: "/img/event/group.jpg", alt: "Speakers and delegates at the 4th Auto Supply Chain Summit, Pune" },
   { src: "/img/event/keynote.jpg", alt: "Theme address on stage at the summit" },
