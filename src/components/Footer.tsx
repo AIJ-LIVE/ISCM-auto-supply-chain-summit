@@ -10,6 +10,7 @@ const quick1 = [
 ];
 const quick2 = [
   ["2026 Recap", LINKS.recap],
+  ["Gallery", LINKS.gallery],
   ["Champions", "/#champions"],
   ["Register", LINKS.register],
   ["Contact us", LINKS.contact],

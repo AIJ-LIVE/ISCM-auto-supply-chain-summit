@@ -6,9 +6,7 @@ import Tracks from "@/components/Tracks";
 import Attend from "@/components/Attend";
 import Speakers from "@/components/Speakers";
 import Champions from "@/components/Champions";
-import Recap from "@/components/Recap";
 import Partners from "@/components/Partners";
-import WhyPartner from "@/components/WhyPartner";
 import Location from "@/components/Location";
 import Footer from "@/components/Footer";
 
@@ -27,9 +25,7 @@ export default function Home() {
         <Attend />
         <Speakers />
         <Champions />
-        <Recap />
         <Partners />
-        <WhyPartner />
         <Location />
       </main>
       <Footer />

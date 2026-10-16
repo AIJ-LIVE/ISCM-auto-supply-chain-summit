@@ -6,6 +6,7 @@ import Reveal from "@/components/Reveal";
 import SectionHead from "@/components/SectionHead";
 import Button, { Arrow } from "@/components/Button";
 import Spectrum from "@/components/Spectrum";
+import WhyPartner from "@/components/WhyPartner";
 import { LogoTile, CompanyMarquee } from "@/components/Partners";
 import { PARTNER_TIERS, PARTNER_BENEFITS, SENIORITY, CONTACT, EVENT } from "@/lib/content";
 
@@ -23,7 +24,7 @@ export default function PartnersPage() {
         <PageHeader
           eyebrow="Partnerships"
           title="Partner with the summit"
-          lead="Put your brand and your experts in front of the people who run automotive supply chains in India, in a focused one-day room."
+          lead="Presenting, platinum, gold, logistics and networking partnerships for the 5th edition — 12 February 2027, Pune."
           image="/img/event/networking.jpg"
         >
           <div className="mt-8 flex flex-wrap gap-3">
@@ -33,23 +34,24 @@ export default function PartnersPage() {
           </div>
         </PageHeader>
 
-        <Spectrum bg="bg-surface" />
+        {/* Moved here from the home page */}
+        <WhyPartner />
 
-        <section className="bg-bg py-16 md:py-24">
+        <section className="bg-surface py-16 md:py-24">
           <div className="container-x">
             <Reveal>
               <SectionHead eyebrow="Why partner" title="What partners get from the room" />
             </Reveal>
             <ul className="mt-12 grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
               {PARTNER_BENEFITS.map((b, i) => (
-                <Reveal as="li" key={b.title} delay={i * 70} className="bg-surface p-6 md:p-7">
+                <Reveal as="li" key={b.title} delay={i * 70} className="bg-bg p-6 md:p-7">
                   <span className="font-display text-[15px] font-semibold text-red">0{i + 1}</span>
                   <h3 className="font-display mt-2 text-[1.45rem] font-semibold text-ink">{b.title}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-ink-2">{b.text}</p>
                 </Reveal>
               ))}
             </ul>
-            <Reveal className="mt-6 rounded-2xl border border-line bg-surface p-6 md:flex md:items-center md:justify-between md:gap-8 md:p-7">
+            <Reveal className="mt-6 rounded-2xl border border-line bg-bg p-6 md:flex md:items-center md:justify-between md:gap-8 md:p-7">
               <p className="text-[16px] text-ink-2">
                 <span className="font-semibold text-ink">{SENIORITY[0].value}% senior and {SENIORITY[1].value}% mid-level</span> delegates at the
                 4th edition, across 65+ automotive companies.
@@ -57,6 +59,8 @@ export default function PartnersPage() {
             </Reveal>
           </div>
         </section>
+
+        <Spectrum />
 
         <section className="bg-surface py-16 md:py-24">
           <div className="container-x">

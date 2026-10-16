@@ -37,6 +37,7 @@ export const LINKS = {
   agenda: "/agenda",
   speakers: "/speakers",
   recap: "/recap",
+  gallery: "/gallery",
   iscm: "https://iscmforums.com/",
   calendar:
     "https://calendar.google.com/calendar/render?action=TEMPLATE&text=5th%20Auto%20Supply%20Chain%20Summit%202027&dates=20270212T023000Z/20270212T123000Z&location=Pune%2C%20India&details=ISCM%20Forums%20%E2%80%94%20www.autosupplychainsummit.com",
@@ -70,6 +71,7 @@ export const NAV = [
     items: [
       { label: "Auto Supply Chain Champions", href: "/#champions" },
       { label: "2026 recap", href: "/recap" },
+      { label: "Photo gallery", href: "/gallery" },
     ],
   },
   {
@@ -569,8 +571,11 @@ export const SOCIAL_REACH = [
 
 export const GALLERY = [
   { src: "/img/event/group.jpg", alt: "Speakers and delegates at the 4th Auto Supply Chain Summit, Pune" },
-  { src: "/img/event/keynote.jpg", alt: "Keynote address at the summit" },
+  { src: "/img/event/keynote.jpg", alt: "Theme address on stage at the summit" },
   { src: "/img/event/audience.jpg", alt: "Delegates following a panel discussion" },
   { src: "/img/event/networking.jpg", alt: "Delegates at the networking tables" },
-  { src: "/img/event/stage-decarbonisation.jpg", alt: "Panel on decarbonising the automotive value chain" },
+  { src: "/img/event/stage-procurement.jpg", alt: "Panel 1: Procurement Transformation" },
+  { src: "/img/event/stage-logistics.jpg", alt: "Panel 2: Logistics Reinvention" },
+  { src: "/img/event/stage-planning.jpg", alt: "Panel 3: Integrated Supply Chain Planning" },
+  { src: "/img/event/stage-decarbonisation.jpg", alt: "Panel 4: Decarbonising the automotive value chain" },
 ];
