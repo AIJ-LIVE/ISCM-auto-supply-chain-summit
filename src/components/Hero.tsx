@@ -6,7 +6,7 @@ import { EVENT, LINKS } from "@/lib/content";
 
 export default function Hero() {
   return (
-    <section id="top" className="relative overflow-hidden bg-bg">
+    <section id="top" className="relative -mt-[72px] overflow-hidden bg-bg">
       {/* background slideshow, low opacity */}
       <HeroSlideshow />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-bg/75 via-bg/55 to-bg" />
@@ -16,7 +16,7 @@ export default function Hero() {
         style={{ background: "radial-gradient(closest-side, #ff2e4d, #ff5c47 40%, #ffb25c 65%, transparent 80%)" }}
       />
 
-      <div className="container-x relative flex min-h-[calc(100svh-72px)] flex-col items-center justify-center pb-40 pt-16 text-center md:pb-52 md:pt-20">
+      <div className="container-x relative flex min-h-[100svh] flex-col items-center justify-center pb-40 pt-[88px] text-center md:pb-52 md:pt-[92px]">
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[12.5px] font-medium text-ink-2">
           <span className="rounded-full border border-line-strong bg-surface/70 px-3 py-1">{EVENT.edition}</span>
           <span>{EVENT.dates}</span>
