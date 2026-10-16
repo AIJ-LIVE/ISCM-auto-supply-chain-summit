@@ -43,6 +43,10 @@ export const LINKS = {
     "https://calendar.google.com/calendar/render?action=TEMPLATE&text=5th%20Auto%20Supply%20Chain%20Summit%202027&dates=20270212T023000Z/20270212T123000Z&location=Pune%2C%20India&details=ISCM%20Forums%20%E2%80%94%20www.autosupplychainsummit.com",
 };
 
+// The "ISCM Supply Chain Ranking / Auto Supply Chain Champions" section is hidden
+// unless this is explicitly turned on. See the note at the top of .env.
+export const SHOW_CHAMPIONS = process.env.NEXT_PUBLIC_SHOW_CHAMPIONS === "true";
+
 export const NAV = [
   {
     label: "The Summit",
@@ -69,7 +73,7 @@ export const NAV = [
   {
     label: "Recognition",
     items: [
-      { label: "Auto Supply Chain Champions", href: "/#champions" },
+      ...(SHOW_CHAMPIONS ? [{ label: "Auto Supply Chain Champions", href: "/#champions" }] : []),
       { label: "2026 recap", href: "/recap" },
       { label: "Photo gallery", href: "/gallery" },
     ],

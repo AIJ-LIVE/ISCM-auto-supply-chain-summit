@@ -10,7 +10,7 @@ import Champions from "@/components/Champions";
 import Button, { Arrow } from "@/components/Button";
 import { PhotoGrid, SocialReach } from "@/components/Gallery";
 import { CompanyMarquee } from "@/components/Partners";
-import { PANELS, PAST, LINKS, EVENT } from "@/lib/content";
+import { PANELS, PAST, LINKS, EVENT, SHOW_CHAMPIONS } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "2026 Recap",
@@ -73,7 +73,7 @@ export default function RecapPage() {
           </div>
         </section>
 
-        <Champions />
+        {SHOW_CHAMPIONS ? <Champions /> : null}
 
         <section className="bg-bg py-16 md:py-24">
           <div className="container-x">

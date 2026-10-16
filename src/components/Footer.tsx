@@ -9,9 +9,9 @@ const quick1 = [
   ["Partners", LINKS.partner],
 ];
 const quick2 = [
+  ...(SHOW_CHAMPIONS ? [["Champions", "/#champions"]] : []),
   ["2026 Recap", LINKS.recap],
   ["Gallery", LINKS.gallery],
-  ["Champions", "/#champions"],
   ["Register", LINKS.register],
   ["Contact us", LINKS.contact],
   ["ISCM Forums", LINKS.iscm],
