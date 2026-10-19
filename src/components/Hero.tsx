@@ -10,11 +10,6 @@ export default function Hero() {
       {/* background slideshow, low opacity */}
       <HeroSlideshow />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-bg/75 via-bg/55 to-bg" />
-      <div
-        aria-hidden
-        className="pointer-events-none absolute left-1/2 top-1/3 h-[520px] w-[760px] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-20 blur-3xl"
-        style={{ background: "radial-gradient(closest-side, rgb(var(--glow-3)), rgb(var(--glow-2)) 40%, rgb(var(--glow-1)) 65%, transparent 80%)" }}
-      />
 
       <div className="container-x relative flex min-h-[100svh] flex-col items-center justify-center pb-40 pt-[88px] text-center md:pb-52 md:pt-[92px]">
         <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[12.5px] font-medium text-ink-2">
