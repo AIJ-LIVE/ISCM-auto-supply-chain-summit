@@ -49,6 +49,7 @@
   --color-magenta: var(--magenta);
   --color-lavender: var(--lavender);
   --color-pink: var(--pink);
+  --color-accent: var(--accent);
   --color-red: var(--red);
   --color-red-deep: var(--red-deep);
   --font-sans: var(--font-inter);
@@ -303,6 +304,98 @@ body {
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+/* split-flap countdown */
+.flip-card {
+  --h: 72px;
+  position: relative;
+  width: 70px;
+  height: var(--h);
+  perspective: 420px;
+  font-family: var(--font-display), var(--font-inter), system-ui, sans-serif;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  font-size: calc(var(--h) * 0.48);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.flip-card-wide {
+  width: 96px;
+}
+@media (min-width: 768px) {
+  .flip-card {
+    --h: 104px;
+    width: 108px;
+  }
+  .flip-card-wide {
+    width: 150px;
+  }
+}
+.flip-half {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50%;
+  overflow: hidden;
+  background: #16161f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backface-visibility: hidden;
+}
+.flip-half > span {
+  display: block;
+  height: var(--h);
+  line-height: var(--h);
+  text-align: center;
+}
+.flip-top {
+  top: 0;
+  border-radius: 14px 14px 0 0;
+  border-bottom: 0;
+  transform-origin: 50% 100%;
+  background: linear-gradient(180deg, #1d1d28, #16161f);
+}
+.flip-bottom {
+  bottom: 0;
+  border-radius: 0 0 14px 14px;
+  border-top: 1px solid rgba(0, 0, 0, 0.6);
+  transform-origin: 50% 0;
+}
+.flip-bottom > span {
+  transform: translateY(-50%);
+}
+.flip-anim-top {
+  z-index: 2;
+  animation: flip-top 0.28s ease-in both;
+}
+.flip-anim-bottom {
+  z-index: 2;
+  animation: flip-bottom 0.28s ease-out 0.28s both;
+}
+@keyframes flip-top {
+  from {
+    transform: rotateX(0deg);
+  }
+  to {
+    transform: rotateX(-90deg);
+  }
+}
+@keyframes flip-bottom {
+  from {
+    transform: rotateX(90deg);
+  }
+  to {
+    transform: rotateX(0deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flip-anim-top,
+  .flip-anim-bottom {
+    animation: none;
+  }
+  .flip-anim-top {
+    display: none;
+  }
 }
 
 .count-tile {
