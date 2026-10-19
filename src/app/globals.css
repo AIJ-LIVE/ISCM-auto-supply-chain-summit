@@ -21,6 +21,8 @@
   --glow-1: 46 242 208;
   --glow-2: 34 184 255;
   --glow-3: 91 108 255;
+  --intro-blue: #1b3bff; /* full-screen loader */
+  --intro-trail: #22b8ff; /* layer that trails the loader out */
   --strip-a: #dcfbf5; /* pale aqua strip */
   --strip-b: #3ee0f5; /* electric cyan strip */
 
@@ -395,6 +397,117 @@ body {
   }
   .flip-anim-top {
     display: none;
+  }
+}
+
+/* ── intro loader ───────────────────────────────────────────────────── */
+html:has(.intro) {
+  overflow: hidden;
+}
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  pointer-events: none;
+  /* failsafe: gone after 6s even if the client script never runs */
+  animation: intro-failsafe 0.01s linear 6s forwards;
+}
+.intro-layer {
+  position: absolute;
+  inset: 0;
+  transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.intro-back {
+  background: var(--intro-trail);
+  transition-delay: 0.14s;
+}
+.intro-front {
+  display: grid;
+  place-items: center;
+  background: var(--intro-blue);
+  pointer-events: auto;
+}
+.intro.is-out .intro-layer {
+  transform: translateY(-100%);
+}
+.intro-inner {
+  padding-inline: 24px;
+  text-align: center;
+  color: #fff;
+  transition:
+    opacity 0.45s ease,
+    transform 0.6s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.intro.is-out .intro-inner {
+  opacity: 0;
+  transform: translateY(-28px);
+}
+.intro-title {
+  font-family: var(--font-display), var(--font-inter), system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.1rem, 5.1vw, 4.6rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  opacity: 0;
+  animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s forwards;
+}
+.intro-date {
+  margin-top: 1.4rem;
+  font-size: clamp(0.78rem, 1.4vw, 1rem);
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  opacity: 0;
+  animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.45s forwards;
+}
+.intro-line {
+  display: block;
+  height: 2px;
+  width: 0;
+  margin: 2rem auto 0;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.7);
+  animation: intro-line 1.5s cubic-bezier(0.65, 0, 0.35, 1) 0.6s forwards;
+}
+@keyframes intro-rise {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes intro-line {
+  to {
+    width: min(160px, 40vw);
+  }
+}
+@keyframes intro-failsafe {
+  to {
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-layer,
+  .intro-inner {
+    transition: opacity 0.35s ease;
+  }
+  .intro.is-out .intro-layer {
+    transform: none;
+    opacity: 0;
+  }
+  .intro-title,
+  .intro-date {
+    animation: none;
+    opacity: 1;
+  }
+  .intro-line {
+    animation: none;
+    width: min(160px, 40vw);
   }
 }
 
