@@ -13,7 +13,12 @@ export default function Hero() {
     <section id="top" className="relative -mt-[72px] overflow-hidden bg-bg">
       {/* background slideshow, low opacity */}
       <HeroSlideshow />
-      <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-bg/75 via-bg/55 to-bg" />
+      <div aria-hidden className="absolute inset-0 bg-gradient-to-b from-bg/80 via-bg/60 to-bg" />
+      {/* thin neon rings, as in ISCM's event creatives */}
+      <div aria-hidden className="hero-rings">
+        <span className="neon-ring neon-ring-a" />
+        <span className="neon-ring neon-ring-b" />
+      </div>
 
       <div className="container-x relative flex min-h-[100svh] flex-col items-center justify-center pb-40 pt-[104px] text-center md:pb-52 md:pt-[112px]">
         {/* organiser lock-up */}
@@ -31,7 +36,8 @@ export default function Hero() {
           </span>
         </div>
 
-        <span className="mt-7 rounded-full border border-line-strong bg-surface/70 px-3.5 py-1 text-[12px] font-semibold uppercase tracking-[0.2em] text-ink-2 md:mt-8">
+        <span className="mt-7 inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/70 px-3.5 py-1 text-[12px] font-semibold uppercase tracking-[0.2em] text-ink-2 md:mt-8">
+          <span className="h-1.5 w-1.5 rounded-full bg-red" aria-hidden />
           {EVENT.edition}
         </span>
 

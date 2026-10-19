@@ -15,17 +15,20 @@ export function SpeakerGrid({ people, mobileLimit }: { people: Speaker[]; mobile
           delay={(i % 6) * 50}
           className={`group ${mobileLimit !== undefined && i >= mobileLimit ? "hidden sm:block" : ""}`}
         >
-          <div className="relative aspect-square overflow-hidden rounded-2xl bg-line">
-            <Image
-              src={`/img/speakers/${s.img}.jpg`}
-              alt={s.name}
-              fill
-              sizes="(min-width:1024px) 16vw, (min-width:768px) 25vw, 50vw"
-              className="object-cover grayscale transition duration-500 group-hover:grayscale-0"
-            />
+          {/* portrait inside a neon ring, like ISCM's speaker creatives */}
+          <div className="speaker-ring mx-auto w-[86%]">
+            <div className="relative h-full w-full overflow-hidden rounded-full bg-surface">
+              <Image
+                src={`/img/speakers/${s.img}.jpg`}
+                alt={s.name}
+                fill
+                sizes="(min-width:1024px) 14vw, (min-width:768px) 22vw, 44vw"
+                className="object-cover grayscale transition duration-500 group-hover:grayscale-0"
+              />
+            </div>
           </div>
-          <h3 className="mt-3 text-[14px] font-semibold leading-snug text-ink">{s.name}</h3>
-          <p className="mt-1 text-[12.5px] leading-snug text-muted">{s.org}</p>
+          <h3 className="mt-4 text-center text-[14px] font-semibold leading-snug text-ink">{s.name}</h3>
+          <p className="mt-1 text-center text-[12.5px] leading-snug text-accent">{s.org}</p>
         </Reveal>
       ))}
     </ul>
