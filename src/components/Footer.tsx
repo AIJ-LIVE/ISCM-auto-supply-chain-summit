@@ -1,5 +1,5 @@
 import Logo from "./Logo";
-import { LINKS, SECRETARIAT, SOCIALS, EVENT } from "@/lib/content";
+import { LINKS, SECRETARIAT, SOCIALS, EVENT, SHOW_CHAMPIONS } from "@/lib/content";
 
 const quick1 = [
   ["Home", "/"],

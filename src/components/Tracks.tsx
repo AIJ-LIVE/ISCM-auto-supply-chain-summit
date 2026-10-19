@@ -23,7 +23,7 @@ function DayTimeline() {
           const isPanel = a.kind === "panel";
           const isBreak = a.kind === "break";
           const card = isPanel
-            ? "w-[220px] border-magenta/35 bg-[linear-gradient(180deg,rgba(255,46,77,0.14),rgba(19,19,26,0.5))] hover:border-magenta/70"
+            ? "w-[220px] tl-panel border-violet/40 hover:border-violet/80"
             : isBreak
               ? "w-[132px] border-dashed border-line bg-transparent hover:border-line-strong"
               : "w-[190px] border-line bg-surface hover:border-line-strong";
@@ -43,7 +43,7 @@ function DayTimeline() {
                 </div>
                 <span
                   className={`mt-2.5 text-[9.5px] font-semibold uppercase tracking-[0.16em] ${
-                    isPanel ? "gradient-text" : a.kind === "partner" ? "text-blue/80" : "text-muted"
+                    isPanel ? "gradient-text" : a.kind === "partner" ? "text-blue" : "text-muted"
                   }`}
                 >
                   {isPanel ? `Panel 0${panelNo}` : a.kind === "partner" ? "Partner talk" : isBreak ? "Break" : "Plenary"}

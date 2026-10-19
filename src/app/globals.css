@@ -10,14 +10,28 @@
   --line-strong: #34343f;
   --dark: #15151d;
   --dark-2: #1b1b25;
-  /* Accent ramp recoloured to the summit's red/ember brand; token names kept from the base theme. */
-  --blue: #ffb25c;
-  --violet: #ff5c47;
-  --magenta: #ff2e4d;
-  --lavender: #e4e6ec;
-  --pink: #ffb3ab;
-  --red: #ff4d55;
-  --red-deep: #e2383f;
+  /* ── PALETTE ──────────────────────────────────────────────────────────
+     "Electric Aqua": aqua → electric sky → vivid indigo, no red.
+     Change these few lines to re-theme the whole site; everything else
+     (gradients, glows, strips, badges, logo) reads from them. */
+  --accent-1: #2ef2d0; /* aqua — gradient start, bright highlights */
+  --accent-2: #22b8ff; /* electric sky — gradient middle */
+  --accent-3: #5b6cff; /* vivid indigo — gradient end, accents on light chips */
+  --accent: #3ee0f5; /* solid accent for labels/numbers on dark */
+  --glow-1: 46 242 208;
+  --glow-2: 34 184 255;
+  --glow-3: 91 108 255;
+  --strip-a: #dcfbf5; /* pale aqua strip */
+  --strip-b: #3ee0f5; /* electric cyan strip */
+
+  /* legacy names from the base theme, mapped onto the palette */
+  --blue: var(--accent-1);
+  --violet: var(--accent-2);
+  --magenta: var(--accent-3);
+  --lavender: var(--strip-a);
+  --pink: var(--strip-b);
+  --red: var(--accent);
+  --red-deep: var(--accent-2);
 }
 
 @theme inline {
@@ -55,7 +69,7 @@ body {
 }
 
 ::selection {
-  background: var(--magenta);
+  background: var(--accent-1);
   color: #0a0a0f;
 }
 
@@ -239,7 +253,7 @@ body {
   align-items: center;
   justify-content: center;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(255, 178, 92, 0.18), rgba(255, 46, 77, 0.18));
+  background: linear-gradient(135deg, rgb(var(--glow-1) / 0.18), rgb(var(--glow-3) / 0.22));
   border: 1px solid rgba(255, 255, 255, 0.08);
   color: #fff;
 }
@@ -280,6 +294,10 @@ body {
     transform: none;
     transition: none;
   }
+}
+
+.tl-panel {
+  background: linear-gradient(180deg, rgb(var(--glow-2) / 0.14), rgba(19, 19, 26, 0.5));
 }
 
 .no-scrollbar {

@@ -17,12 +17,12 @@ export default function Champions() {
         <div
           aria-hidden
           className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full opacity-30 blur-3xl"
-          style={{ background: "radial-gradient(closest-side, #e2383f, #8f2a4d 45%, transparent 75%)" }}
+          style={{ background: "radial-gradient(closest-side, rgb(var(--glow-2)), rgb(var(--glow-3)) 45%, transparent 75%)" }}
         />
         <div
           aria-hidden
           className="pointer-events-none absolute -bottom-48 -left-24 h-[480px] w-[480px] rounded-full opacity-25 blur-3xl"
-          style={{ background: "radial-gradient(closest-side, #d2691f, transparent 75%)" }}
+          style={{ background: "radial-gradient(closest-side, rgb(var(--glow-1)), transparent 75%)" }}
         />
 
         <div className="relative grid gap-12 lg:grid-cols-12">

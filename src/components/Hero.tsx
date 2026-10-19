@@ -13,7 +13,7 @@ export default function Hero() {
       <div
         aria-hidden
         className="pointer-events-none absolute left-1/2 top-1/3 h-[520px] w-[760px] -translate-x-1/2 -translate-y-1/2 rounded-full opacity-20 blur-3xl"
-        style={{ background: "radial-gradient(closest-side, #ff2e4d, #ff5c47 40%, #ffb25c 65%, transparent 80%)" }}
+        style={{ background: "radial-gradient(closest-side, rgb(var(--glow-3)), rgb(var(--glow-2)) 40%, rgb(var(--glow-1)) 65%, transparent 80%)" }}
       />
 
       <div className="container-x relative flex min-h-[100svh] flex-col items-center justify-center pb-40 pt-[88px] text-center md:pb-52 md:pt-[92px]">
