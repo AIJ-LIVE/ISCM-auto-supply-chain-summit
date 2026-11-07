@@ -41,8 +41,8 @@ export default function Speakers() {
     <section id="speakers" className="container-x scroll-mt-20 py-16 md:py-24">
       <Reveal>
         <SectionHead
-          eyebrow="2026 Speakers"
-          title="Voices that led the 4th edition"
+          eyebrow="4th Edition · 2026"
+          title="Past Speakers"
           lead="Supply chain heads from Maruti Suzuki, Ashok Leyland, Cummins, Volvo, Mercedes-Benz, Tata Motors and more took the stage in Pune. 2027 speakers will be announced in the run-up to the summit."
           action={
             <Button href={LINKS.speakers} variant="secondary">
