@@ -8,7 +8,7 @@ import Button, { Arrow } from "@/components/Button";
 import Spectrum from "@/components/Spectrum";
 import WhyPartner from "@/components/WhyPartner";
 import { LogoTile, CompanyMarquee } from "@/components/Partners";
-import { PARTNER_TIERS, PARTNER_BENEFITS, SENIORITY, CONTACT, EVENT } from "@/lib/content";
+import { ALL_PARTNERS, PARTNER_BENEFITS, SENIORITY, CONTACT, EVENT } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Partners",
@@ -65,23 +65,18 @@ export default function PartnersPage() {
         <section className="bg-surface py-16 md:py-24">
           <div className="container-x">
             <Reveal>
-              <SectionHead eyebrow="2026 partners" title="Who partnered with the 4th edition" />
+              <SectionHead eyebrow="Past sponsors" title="Who supported the 4th edition" />
             </Reveal>
-            <div className="mt-12 space-y-12">
-              {PARTNER_TIERS.map((t) => (
-                <Reveal key={t.tier}>
-                  <h3 className="font-display border-b border-line pb-3 text-[1.5rem] font-semibold text-ink">{t.tier}</h3>
-                  <ul className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-                    {t.partners.map((p) => (
-                      <li key={p.name}>
-                        <LogoTile p={p} large />
-                        {p.about ? <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{p.about}</p> : null}
-                      </li>
-                    ))}
-                  </ul>
-                </Reveal>
-              ))}
-            </div>
+            <Reveal className="mt-12">
+              <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {ALL_PARTNERS.map((p) => (
+                  <li key={p.name}>
+                    <LogoTile p={p} large />
+                    {p.about ? <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{p.about}</p> : null}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
           </div>
         </section>
 

@@ -6,7 +6,7 @@ import Strips from "./Strips";
 import HeroSlideshow from "./HeroSlideshow";
 import { EVENT, LINKS } from "@/lib/content";
 
-// Event-poster hero: organiser lock-up, the summit name as the headline, a
+// Event-poster hero: organiser logo, the summit name as the headline, a
 // one-line promise, date + venue, two CTAs and a split-flap countdown.
 export default function Hero() {
   return (
@@ -21,20 +21,15 @@ export default function Hero() {
       </div>
 
       <div className="container-x relative flex min-h-[100svh] flex-col items-center justify-center pb-40 pt-[104px] text-center md:pb-52 md:pt-[112px]">
-        {/* organiser lock-up */}
-        <div className="flex items-end justify-center gap-3 md:gap-4">
-          <Image
-            src="/img/iscm-logo-light.png"
-            alt="ISCM Forums"
-            width={1536}
-            height={800}
-            priority
-            className="h-14 w-auto md:h-20"
-          />
-          <span className="font-display pb-1 text-[1.6rem] font-medium italic tracking-[-0.01em] text-ink-2 md:pb-1.5 md:text-[2.3rem]">
-            presents
-          </span>
-        </div>
+        {/* organiser logo */}
+        <Image
+          src="/img/iscm-logo-light.png"
+          alt="ISCM Forums"
+          width={1536}
+          height={800}
+          priority
+          className="h-14 w-auto md:h-20"
+        />
 
         <span className="mt-7 inline-flex items-center gap-2 rounded-full border border-line-strong bg-surface/70 px-3.5 py-1 text-[12px] font-semibold uppercase tracking-[0.2em] text-ink-2 md:mt-8">
           <span className="h-1.5 w-1.5 rounded-full bg-red" aria-hidden />

@@ -1,7 +1,7 @@
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 import Button, { Arrow } from "./Button";
-import { PARTNER_TIERS, ALL_PARTNERS, COMPANIES, LINKS, type Partner } from "@/lib/content";
+import { ALL_PARTNERS, COMPANIES, LINKS, type Partner } from "@/lib/content";
 
 export function LogoTile({ p, large }: { p: Partner; large?: boolean }) {
   return (
@@ -91,15 +91,13 @@ export default function Partners() {
       </Reveal>
 
       <Reveal className="mt-10">
-        {PARTNER_TIERS.map((t) => (
-          <Group key={t.tier} label={t.tier}>
-            <div className="flex flex-wrap gap-3">
-              {t.partners.map((p) => (
-                <LogoTile key={p.name} p={p} />
-              ))}
-            </div>
-          </Group>
-        ))}
+        <Group label="Past Sponsors">
+          <div className="flex flex-wrap gap-3">
+            {ALL_PARTNERS.map((p) => (
+              <LogoTile key={p.name} p={p} />
+            ))}
+          </div>
+        </Group>
         <Group label="Past Participants">
           <CompanyMarquee />
         </Group>
