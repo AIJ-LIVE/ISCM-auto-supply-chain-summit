@@ -1,16 +1,19 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import { EVENT } from "@/lib/content";
 
-const MIN_SHOW = 1800; // long enough for the title to land and be read
-const MAX_WAIT = 4500; // never hold the visitor longer than this on a slow load
+const MIN_SHOW = 2300; // long enough for the photos and title to land and be read
+const MAX_WAIT = 4800; // never hold the visitor longer than this on a slow load
 const EXIT_MS = 1300; // curtain + trailing layer
+const PHOTOS = ["/img/intro/1.jpg", "/img/intro/2.jpg", "/img/intro/3.jpg", "/img/intro/4.jpg"];
 
-// Full-screen blue intro. It is server-rendered visible so the hero never
-// flashes first; once the page has loaded (or MAX_WAIT passes) the blue lifts
-// away with a lighter layer trailing just behind it, revealing the hero.
-// A CSS failsafe hides it after 6s even if this script never runs.
+// Minimal dark intro: four photos from the last edition rise in one after
+// another, then the summit name in white. Once the page has loaded (or MAX_WAIT
+// passes) the dark panel lifts away to reveal the hero. It is server-rendered
+// visible so the hero never flashes first, and a CSS failsafe hides it after
+// 6.5s even if this script never runs.
 export default function IntroLoader() {
   const [phase, setPhase] = useState<"in" | "out" | "done">("in");
 
@@ -49,11 +52,15 @@ export default function IntroLoader() {
       <div className="intro-layer intro-back" />
       <div className="intro-layer intro-front">
         <div className="intro-inner">
-          <p className="intro-title">
-            Auto Supply Chain Summit {EVENT.year}
-          </p>
+          <div className="intro-photos">
+            {PHOTOS.map((src, i) => (
+              <span key={src} className="intro-photo" style={{ animationDelay: `${0.1 + i * 0.14}s` }}>
+                <Image src={src} alt="" width={360} height={450} sizes="150px" priority />
+              </span>
+            ))}
+          </div>
+          <p className="intro-title">Auto Supply Chain Summit {EVENT.year}</p>
           <p className="intro-date">{EVENT.date}</p>
-          <span className="intro-line" />
         </div>
       </div>
     </div>

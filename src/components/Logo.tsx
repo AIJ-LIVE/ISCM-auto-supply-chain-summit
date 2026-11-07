@@ -28,7 +28,7 @@ export default function Logo({ tone = "dark", withIscm = true }: { tone?: "dark"
         <Emblem className="h-10 w-10 shrink-0 md:h-11 md:w-11" tone={tone} />
         <span className="font-display flex flex-col text-[15px] leading-[0.95] font-bold uppercase tracking-[0.04em] md:text-[17px]">
           <span className={light ? "text-white" : "text-ink"}>Auto Supply</span>
-          <span className="text-[#ff4d55]">Chain Summit</span>
+          <span className="text-accent">Chain Summit</span>
         </span>
       </span>
       {withIscm ? (

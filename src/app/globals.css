@@ -23,8 +23,8 @@
   --glow-1: 45 212 245; /* cyan */
   --glow-2: 30 155 255; /* electric blue */
   --glow-3: 11 87 255; /* deep blue */
-  --intro-blue: var(--accent-deep); /* full-screen loader */
-  --intro-trail: var(--accent); /* layer that trails the loader out */
+  --intro-blue: var(--bg); /* full-screen loader (dark) */
+  --intro-trail: #141418; /* layer that trails the loader out */
   --strip-a: #f2f5fa; /* white strip */
   --strip-b: var(--accent); /* electric blue strip */
 
@@ -415,7 +415,7 @@ html:has(.intro) {
   z-index: 100;
   pointer-events: none;
   /* failsafe: gone after 6s even if the client script never runs */
-  animation: intro-failsafe 0.01s linear 6s forwards;
+  animation: intro-failsafe 0.01s linear 6.5s forwards;
 }
 .intro-layer {
   position: absolute;
@@ -450,11 +450,11 @@ html:has(.intro) {
 .intro-title {
   font-family: var(--font-display), var(--font-inter), system-ui, sans-serif;
   font-weight: 700;
-  font-size: clamp(2.1rem, 5.1vw, 4.6rem);
+  font-size: clamp(1.8rem, 4.4vw, 3.9rem);
   line-height: 1;
   letter-spacing: -0.035em;
   opacity: 0;
-  animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.15s forwards;
+  animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.7s forwards;
 }
 .intro-date {
   margin-top: 1.4rem;
@@ -462,18 +462,46 @@ html:has(.intro) {
   font-weight: 600;
   letter-spacing: 0.32em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(255, 255, 255, 0.6);
   opacity: 0;
-  animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.45s forwards;
+  animation: intro-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 0.95s forwards;
 }
-.intro-line {
+.intro-photos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: clamp(8px, 1.2vw, 14px);
+  margin-bottom: clamp(1.8rem, 3.4vw, 2.6rem);
+}
+.intro-photo {
   display: block;
-  height: 2px;
-  width: 0;
-  margin: 2rem auto 0;
-  border-radius: 2px;
-  background: rgba(255, 255, 255, 0.7);
-  animation: intro-line 1.5s cubic-bezier(0.65, 0, 0.35, 1) 0.6s forwards;
+  width: clamp(62px, 17vw, 150px);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  opacity: 0;
+  animation: intro-photo 0.85s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+.intro-photo:nth-child(even) {
+  margin-top: clamp(14px, 2.4vw, 30px);
+}
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(0.25) brightness(0.88);
+}
+@keyframes intro-photo {
+  from {
+    opacity: 0;
+    transform: translateY(26px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 @keyframes intro-rise {
   from {
@@ -483,11 +511,6 @@ html:has(.intro) {
   to {
     opacity: 1;
     transform: none;
-  }
-}
-@keyframes intro-line {
-  to {
-    width: min(160px, 40vw);
   }
 }
 @keyframes intro-failsafe {
@@ -510,9 +533,9 @@ html:has(.intro) {
     animation: none;
     opacity: 1;
   }
-  .intro-line {
+  .intro-photo {
     animation: none;
-    width: min(160px, 40vw);
+    opacity: 1;
   }
 }
 
