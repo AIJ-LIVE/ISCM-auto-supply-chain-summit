@@ -20,10 +20,18 @@ export function Emblem({ className = "", tone = "dark" }: { className?: string; 
   );
 }
 
-export default function Logo({ tone = "dark", withIscm = true }: { tone?: "dark" | "light"; withIscm?: boolean }) {
+export default function Logo({
+  tone = "dark",
+  withIscm = true,
+  iscmFirst = false,
+}: {
+  tone?: "dark" | "light";
+  withIscm?: boolean;
+  iscmFirst?: boolean;
+}) {
   const light = tone === "light";
   return (
-    <span className="flex items-center gap-3 md:gap-4">
+    <span className={`flex items-center gap-3 md:gap-4 ${iscmFirst ? "flex-row-reverse" : ""}`}>
       <span className="flex items-center gap-2">
         <Emblem className="h-10 w-10 shrink-0 md:h-11 md:w-11" tone={tone} />
         <span className="font-display flex flex-col text-[15px] leading-[0.95] font-bold uppercase tracking-[0.04em] md:text-[17px]">

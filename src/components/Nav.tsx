@@ -5,7 +5,18 @@ import Link from "next/link";
 import Logo from "./Logo";
 import { NAV, LINKS } from "@/lib/content";
 
-export default function Nav() {
+// Flat link set for the hero-2 option (client mock-up): one dropdown, then
+// direct links, with a single outlined Partner button on the right.
+const V2_LINKS = [
+  { label: "Agenda", href: "/agenda" },
+  { label: "Speakers", href: "/speakers" },
+  { label: "Partners", href: "/partners" },
+  { label: "Venue", href: "/#location" },
+  { label: "Contact", href: "/contact" },
+];
+
+export default function Nav({ variant = "default" }: { variant?: "default" | "v2" }) {
+  const v2 = variant === "v2";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -31,11 +42,11 @@ export default function Nav() {
     >
       <div className="container-x flex h-[72px] items-center justify-between gap-6">
         <Link href="/" className="flex shrink-0 items-center" aria-label="Auto Supply Chain Summit 2027">
-          <Logo tone="light" />
+          <Logo tone="light" iscmFirst={v2} />
         </Link>
 
         <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary">
-          {NAV.map((group) => (
+          {(v2 ? NAV.slice(0, 1) : NAV).map((group) => (
             <div key={group.label} className="group relative">
               <button
                 type="button"
@@ -62,21 +73,41 @@ export default function Nav() {
               </div>
             </div>
           ))}
+          {v2
+            ? V2_LINKS.map((l) => (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  className="flex h-10 items-center whitespace-nowrap rounded-full px-3 text-[13.5px] font-medium text-ink-2 transition hover:text-ink"
+                >
+                  {l.label}
+                </a>
+              ))
+            : null}
         </nav>
 
-        <div className="hidden items-center gap-2 xl:flex">
-          <a href={LINKS.partner} className="h-10 whitespace-nowrap rounded-full px-4 text-[13.5px] font-medium leading-10 text-ink-2 transition hover:text-ink">
-            Partner with Us
-          </a>
+        {v2 ? (
           <a
-            href={LINKS.register}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex h-10 items-center rounded-full bg-ink px-5 text-[13.5px] font-medium text-bg transition hover:bg-white"
+            href={LINKS.partner}
+            className="hidden h-11 items-center gap-2 whitespace-nowrap rounded-lg border border-white/60 px-5 text-[14px] font-medium text-ink transition hover:border-white hover:bg-white/5 xl:inline-flex"
           >
-            Register
+            Partner with Us <span aria-hidden>&rarr;</span>
           </a>
-        </div>
+        ) : (
+          <div className="hidden items-center gap-2 xl:flex">
+            <a href={LINKS.partner} className="h-10 whitespace-nowrap rounded-full px-4 text-[13.5px] font-medium leading-10 text-ink-2 transition hover:text-ink">
+              Partner with Us
+            </a>
+            <a
+              href={LINKS.register}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex h-10 items-center rounded-full bg-ink px-5 text-[13.5px] font-medium text-bg transition hover:bg-white"
+            >
+              Register
+            </a>
+          </div>
+        )}
 
         <button
           type="button"

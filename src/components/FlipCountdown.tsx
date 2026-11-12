@@ -47,7 +47,15 @@ function FlipUnit({ value, mod, digits, label }: { value: number | null; mod?: n
   );
 }
 
-export default function FlipCountdown({ target }: { target: string }) {
+export default function FlipCountdown({
+  target,
+  compact = false,
+  align = "center",
+}: {
+  target: string;
+  compact?: boolean;
+  align?: "center" | "start";
+}) {
   const [parts, setParts] = useState<Parts>(null);
 
   useEffect(() => {
@@ -64,7 +72,11 @@ export default function FlipCountdown({ target }: { target: string }) {
   const label = parts ? `${parts.d} days, ${parts.h} hours, ${parts.m} minutes to go` : "Countdown to the summit";
 
   return (
-    <div className="flex items-start justify-center gap-2.5 sm:gap-4" role="timer" aria-label={label}>
+    <div
+      className={`flex items-start gap-2.5 sm:gap-4 ${align === "start" ? "justify-start" : "justify-center"} ${compact ? "flip-compact" : ""}`}
+      role="timer"
+      aria-label={label}
+    >
       <FlipUnit value={parts?.d ?? null} digits={3} label="Days" />
       <FlipUnit value={parts?.h ?? null} mod={24} digits={2} label="Hours" />
       <FlipUnit value={parts?.m ?? null} mod={60} digits={2} label="Minutes" />

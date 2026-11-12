@@ -339,6 +339,23 @@ body {
     width: 150px;
   }
 }
+.flip-compact .flip-card {
+  --h: 58px;
+  width: 54px;
+}
+.flip-compact .flip-card-wide {
+  width: 76px;
+}
+@media (min-width: 768px) {
+  .flip-compact .flip-card {
+    --h: 70px;
+    width: 68px;
+  }
+  .flip-compact .flip-card-wide {
+    width: 96px;
+  }
+}
+
 .flip-half {
   position: absolute;
   left: 0;
