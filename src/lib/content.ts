@@ -47,7 +47,7 @@ export const LINKS = {
 // unless this is explicitly turned on. See the note at the top of .env.
 // Which hero the home page uses: 1 = centred poster hero with photo slideshow,
 // 2 = neon automotive scene from the client mock-up (preview at /hero-2).
-export const HOME_HERO: 1 | 2 = 1;
+export const HOME_HERO: 1 | 2 = 2;
 
 export const SHOW_CHAMPIONS = process.env.NEXT_PUBLIC_SHOW_CHAMPIONS === "true";
 
