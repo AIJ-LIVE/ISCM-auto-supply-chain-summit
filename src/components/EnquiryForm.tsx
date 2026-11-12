@@ -5,10 +5,8 @@ import { CONTACT } from "@/lib/content";
 
 const TOPICS = [
   { value: "delegate", label: "Attending as a delegate" },
-  { value: "partner", label: "Partnership / sponsorship" },
+  { value: "partner", label: "Partnership / Sponsorship" },
   { value: "speaking", label: "Speaking opportunity" },
-  { value: "report", label: "Request the 2026 report" },
-  { value: "other", label: "Something else" },
 ];
 
 const field =

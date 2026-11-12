@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { BsCalendar3, BsGeoAltFill } from "react-icons/bs";
+import { BsCalendar3 } from "react-icons/bs";
 import { Arrow } from "./Button";
 import FlipCountdown from "./FlipCountdown";
 import { EVENT, LINKS } from "@/lib/content";
@@ -53,11 +53,6 @@ export default function Hero2() {
             <span className="inline-flex items-center gap-3">
               <BsCalendar3 className="h-[18px] w-[18px] text-accent" aria-hidden />
               {EVENT.date}
-            </span>
-            <span className="hidden h-7 w-px bg-white/25 sm:block" aria-hidden />
-            <span className="inline-flex items-center gap-3">
-              <BsGeoAltFill className="h-[18px] w-[18px] text-accent" aria-hidden />
-              {EVENT.city}, India
             </span>
           </div>
 

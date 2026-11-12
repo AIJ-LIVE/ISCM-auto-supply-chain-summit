@@ -12,8 +12,7 @@ const V2_LINKS = [
   { label: "Speakers", href: "/speakers" },
   { label: "Our Partners", href: "/partners" },
   { label: "Glimpses 2026", href: "/gallery" },
-  { label: "Venue", href: "/#location" },
-  { label: "Contact", href: "/contact" },
+  { label: "Contact Us", href: "/contact" },
 ];
 
 export default function Nav({ variant = "v2" }: { variant?: "default" | "v2" }) {
