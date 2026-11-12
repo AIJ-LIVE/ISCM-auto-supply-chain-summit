@@ -18,21 +18,6 @@ export function LogoTile({ p, large }: { p: Partner; large?: boolean }) {
   );
 }
 
-function LogoMarquee({ items, duration = 70 }: { items: Partner[]; duration?: number }) {
-  const doubled = [...items, ...items];
-  return (
-    <div className="marquee overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_8%,black_92%,transparent)]">
-      <div className="marquee-track items-center gap-3" style={{ ["--marquee-duration" as string]: `${duration}s` }}>
-        {doubled.map((p, i) => (
-          <div key={`${p.name}-${i}`} className="logo-tile flex h-20 w-44 shrink-0 items-center justify-center rounded-2xl px-5" title={p.name}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/img/partners/${p.logo}`} alt={p.name} loading="lazy" className="max-h-12 w-auto max-w-full object-contain" />
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
 
 // Two slow-scrolling pill rows (pause on hover), also used by the partners and recap pages.
 export function CompanyMarquee() {
@@ -50,7 +35,7 @@ export function CompanyMarquee() {
               <span
                 key={`${c}-${i}`}
                 aria-hidden={i >= row.length || undefined}
-                className="shrink-0 whitespace-nowrap rounded-full border border-line bg-surface px-3.5 py-1.5 text-[13px] text-ink-2 transition hover:border-line-strong hover:text-ink"
+                className="shrink-0 whitespace-nowrap rounded-full border border-line-strong bg-surface px-4 py-2 text-[15px] font-medium text-ink transition hover:border-accent"
               >
                 {c}
               </span>
@@ -87,10 +72,6 @@ export default function Partners() {
       </Reveal>
 
       <Reveal className="mt-12">
-        <LogoMarquee items={ALL_PARTNERS} duration={60} />
-      </Reveal>
-
-      <Reveal className="mt-10">
         <Group label="Past Sponsors">
           <div className="flex flex-wrap gap-3">
             {ALL_PARTNERS.map((p) => (

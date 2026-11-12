@@ -10,7 +10,7 @@ import { PhotoGrid } from "@/components/Gallery";
 import { EVENT, PAST, LINKS } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Gallery",
+  title: "Glimpses 2026",
   description:
     "Photographs from the 4th Auto Supply Chain Summit, 6 March 2026 at Hotel Novotel, Pune — panels, keynotes, networking and the ISCM Supply Chain Ranking.",
 };
@@ -22,7 +22,7 @@ export default function GalleryPage() {
       <main>
         <PageHeader
           eyebrow={`${PAST.edition} · ${PAST.date}`}
-          title="Gallery"
+          title="Glimpses 2026"
           lead={`Four panels, 40+ speakers and 145+ supply chain leaders at ${PAST.venue} — the day in pictures.`}
           image="/img/event/audience.jpg"
         />
@@ -63,9 +63,6 @@ export default function GalleryPage() {
             <div className="flex shrink-0 flex-wrap gap-3">
               <Button href={LINKS.register} size="lg">
                 Book Your Slot <Arrow />
-              </Button>
-              <Button href={LINKS.recap} variant="secondary" size="lg">
-                See the 2026 recap
               </Button>
             </div>
           </div>

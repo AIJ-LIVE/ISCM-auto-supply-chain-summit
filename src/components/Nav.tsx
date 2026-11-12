@@ -1,21 +1,22 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Link from "next/link";
 import Logo from "./Logo";
 import { NAV, LINKS } from "@/lib/content";
 
-// Flat link set for the hero-2 option (client mock-up): one dropdown, then
-// direct links, with a single outlined Partner button on the right.
+// Site nav (client mock-up + feedback Nov 2026): one "The Summit" dropdown,
+// then direct tabs, with a single outlined Register button on the right.
+// Contact is one link (no dropdown) and there is no Recognition tab.
 const V2_LINKS = [
   { label: "Agenda", href: "/agenda" },
   { label: "Speakers", href: "/speakers" },
-  { label: "Partners", href: "/partners" },
+  { label: "Our Partners", href: "/partners" },
+  { label: "Glimpses 2026", href: "/gallery" },
   { label: "Venue", href: "/#location" },
   { label: "Contact", href: "/contact" },
 ];
 
-export default function Nav({ variant = "default" }: { variant?: "default" | "v2" }) {
+export default function Nav({ variant = "v2" }: { variant?: "default" | "v2" }) {
   const v2 = variant === "v2";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -41,9 +42,9 @@ export default function Nav({ variant = "default" }: { variant?: "default" | "v2
       }`}
     >
       <div className="container-x flex h-[72px] items-center justify-between gap-6">
-        <Link href="/" className="flex shrink-0 items-center" aria-label="Auto Supply Chain Summit 2027">
-          <Logo tone="light" iscmFirst={v2} />
-        </Link>
+        <div className="flex shrink-0 items-center">
+          <Logo tone="light" iscmFirst={v2} linked />
+        </div>
 
         <nav className="hidden items-center gap-0.5 xl:flex" aria-label="Primary">
           {(v2 ? NAV.slice(0, 1) : NAV).map((group) => (
@@ -88,10 +89,12 @@ export default function Nav({ variant = "default" }: { variant?: "default" | "v2
 
         {v2 ? (
           <a
-            href={LINKS.partner}
+            href={LINKS.register}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden h-11 items-center gap-2 whitespace-nowrap rounded-lg border border-white/60 px-5 text-[14px] font-medium text-ink transition hover:border-white hover:bg-white/5 xl:inline-flex"
           >
-            Partner with Us <span aria-hidden>&rarr;</span>
+            Register <span aria-hidden>&rarr;</span>
           </a>
         ) : (
           <div className="hidden items-center gap-2 xl:flex">
@@ -127,7 +130,7 @@ export default function Nav({ variant = "default" }: { variant?: "default" | "v2
       {open ? (
         <div className="fixed inset-x-0 top-[72px] bottom-0 z-40 overflow-y-auto border-t border-line bg-bg xl:hidden">
           <div className="container-x py-4">
-            {NAV.map((group) => (
+            {(v2 ? NAV.slice(0, 1) : NAV).map((group) => (
               <details key={group.label} className="group border-b border-line py-1">
                 <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-base font-medium">
                   {group.label}
@@ -144,6 +147,18 @@ export default function Nav({ variant = "default" }: { variant?: "default" | "v2
                 </ul>
               </details>
             ))}
+            {v2
+              ? V2_LINKS.map((l) => (
+                  <a
+                    key={l.href}
+                    href={l.href}
+                    onClick={() => setOpen(false)}
+                    className="block border-b border-line py-4 text-base font-medium"
+                  >
+                    {l.label}
+                  </a>
+                ))
+              : null}
             <div className="mt-6 flex flex-col gap-3">
               <a
                 href={LINKS.register}
@@ -153,9 +168,11 @@ export default function Nav({ variant = "default" }: { variant?: "default" | "v2
               >
                 Register
               </a>
-              <a href={LINKS.partner} onClick={() => setOpen(false)} className="flex h-12 items-center justify-center rounded-full border border-line-strong text-[15px] font-medium">
-                Partner with Us
-              </a>
+              {v2 ? null : (
+                <a href={LINKS.partner} onClick={() => setOpen(false)} className="flex h-12 items-center justify-center rounded-full border border-line-strong text-[15px] font-medium">
+                  Partner with Us
+                </a>
+              )}
             </div>
           </div>
         </div>

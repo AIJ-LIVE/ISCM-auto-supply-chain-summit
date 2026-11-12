@@ -75,14 +75,6 @@ export const NAV = [
     ],
   },
   {
-    label: "Recognition",
-    items: [
-      ...(SHOW_CHAMPIONS ? [{ label: "Auto Supply Chain Champions", href: "/#champions" }] : []),
-      { label: "2026 recap", href: "/recap" },
-      { label: "Photo gallery", href: "/gallery" },
-    ],
-  },
-  {
     label: "Partners",
     items: [
       { label: "Our partners", href: "/#partners" },

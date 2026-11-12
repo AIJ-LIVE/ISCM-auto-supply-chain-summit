@@ -1,7 +1,6 @@
 import Image from "next/image";
-import Button, { Arrow } from "./Button";
 import Reveal from "./Reveal";
-import { RECAP, LINKS } from "@/lib/content";
+import { RECAP } from "@/lib/content";
 
 export default function Recap() {
   return (
@@ -13,11 +12,6 @@ export default function Recap() {
             Relive the <span className="gradient-text">4th edition</span>
           </h2>
           <p className="mt-6 text-[15px] leading-[1.75] text-ink-2 md:text-[16px]">{RECAP.body}</p>
-          <div className="mt-8">
-            <Button href={LINKS.recap}>
-              See the full recap <Arrow />
-            </Button>
-          </div>
         </Reveal>
 
         <Reveal className="lg:col-span-7" delay={120}>

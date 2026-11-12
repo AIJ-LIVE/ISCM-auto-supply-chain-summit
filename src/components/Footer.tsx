@@ -6,12 +6,11 @@ const quick1 = [
   ["About the Summit", "/#about"],
   ["Agenda", LINKS.agenda],
   ["Speakers", LINKS.speakers],
-  ["Partners", LINKS.partner],
+  ["Our Partners", LINKS.partner],
 ];
 const quick2 = [
   ...(SHOW_CHAMPIONS ? [["Champions", "/#champions"]] : []),
-  ["2026 Recap", LINKS.recap],
-  ["Gallery", LINKS.gallery],
+  ["Glimpses 2026", LINKS.gallery],
   ["Register", LINKS.register],
   ["Contact us", LINKS.contact],
   ["ISCM Forums", LINKS.iscm],
@@ -23,7 +22,7 @@ export default function Footer() {
       <div className="container-x py-14">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
-            <Logo tone="light" />
+            <Logo tone="light" linked />
             <p className="mt-6 max-w-sm text-[14px] leading-relaxed text-ink-2">
               {EVENT.edition} · {EVENT.dates}
               <br />
