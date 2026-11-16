@@ -2,8 +2,8 @@
 
 :root {
   /* ── PALETTE: "Jet Black" ───────────────────────────────────────────────
-     Client brief (Oct 2026): jet black, electric blue, a mild touch of a
-     different (warm signal) red, hardly any pink. Mirrors ISCM's own event
+     Client brief (Oct 2026): jet black + electric blue. Nov 2026: the whole
+     site is blue-themed — no red anywhere (--signal is now a blue). Mirrors ISCM's own event
      creatives — black canvas, white type, one blue accent, thin neon rings.
      Change these lines to re-theme the site; everything reads from them. */
   --bg: #000000; /* jet black */
@@ -19,7 +19,7 @@
   --accent: #1e9bff; /* electric blue — highlight words, buttons, icons */
   --accent-deep: #0b57ff; /* deeper blue — loader, text on light chips */
   --cyan: #2dd4f5; /* neon highlight, rings only */
-  --signal: #ff4a3d; /* the mild "different" red — small accents only */
+  --signal: var(--accent); /* was a mild red; client asked for all-blue (Nov 2026) */
   --glow-1: 45 212 245; /* cyan */
   --glow-2: 30 155 255; /* electric blue */
   --glow-3: 11 87 255; /* deep blue */
@@ -585,7 +585,7 @@ html:has(.intro) {
     var(--cyan) 140deg,
     rgb(var(--glow-1) / 0) 190deg,
     transparent 250deg,
-    rgb(255 74 61 / 0) 290deg,
+    rgb(var(--glow-2) / 0) 290deg,
     var(--signal) 318deg,
     transparent 340deg
   );

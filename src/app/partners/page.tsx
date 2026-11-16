@@ -23,7 +23,6 @@ export default function PartnersPage() {
         <PageHeader
           eyebrow="Partnerships"
           title="Partner with the summit"
-          lead="Presenting, platinum, gold, logistics and networking partnerships for the 5th edition — 12 February 2027, Pune."
           image="/img/event/networking.jpg"
         >
           <div className="mt-8 flex flex-wrap gap-3">
@@ -58,14 +57,16 @@ export default function PartnersPage() {
               <SectionHead eyebrow="Past sponsors" title="Past Partners" />
             </Reveal>
             <Reveal className="mt-12">
-              <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-                {ALL_PARTNERS.map((p) => (
-                  <li key={p.name}>
-                    <LogoTile p={p} large />
-                    {p.about ? <p className="mt-3 text-[15px] leading-relaxed text-ink-2">{p.about}</p> : null}
-                  </li>
-                ))}
-              </ul>
+              {/* one auto-scrolling row (pauses on hover); the list is doubled for a seamless loop */}
+              <div className="marquee overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)]">
+                <ul className="marquee-track" style={{ ["--marquee-duration" as string]: "45s" }}>
+                  {[...ALL_PARTNERS, ...ALL_PARTNERS].map((p, i) => (
+                    <li key={`${p.name}-${i}`} className="shrink-0 pr-5" aria-hidden={i >= ALL_PARTNERS.length || undefined}>
+                      <LogoTile p={p} large />
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </Reveal>
           </div>
         </section>
