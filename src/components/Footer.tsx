@@ -95,6 +95,12 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col gap-3 border-t border-line pt-6 text-[12.5px] text-muted md:flex-row md:items-center md:justify-between">
           <p>© {EVENT.year} {SECRETARIAT.name} All rights reserved.</p>
+          <p>
+            Designed and developed by{" "}
+            <a href="https://www.aijugaad.co" target="_blank" rel="noopener" className="font-medium text-ink-2 hover:text-ink">
+              AIJ LIVE
+            </a>
+          </p>
           <div className="flex gap-5">
             <a href={LINKS.iscm} className="hover:text-ink">
               iscmforums.com
