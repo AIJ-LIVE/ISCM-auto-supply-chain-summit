@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 type Props = {
-  eyebrow: string;
+  eyebrow?: string;
   title: ReactNode;
   lead?: ReactNode;
   action?: ReactNode;
@@ -16,9 +16,9 @@ export default function SectionHead({ eyebrow, title, lead, action, dark, align 
       className={`flex flex-col gap-6 md:flex-row md:items-end md:justify-between ${center ? "md:flex-col md:items-center text-center" : ""}`}
     >
       <div className={`max-w-3xl ${center ? "mx-auto" : ""}`}>
-        <p className={`eyebrow ${dark ? "text-white/50" : ""}`}>{eyebrow}</p>
+        {eyebrow ? <p className={`eyebrow ${dark ? "text-white/50" : ""}`}>{eyebrow}</p> : null}
         <h2
-          className={`font-display mt-4 text-[2rem] leading-[1.05] font-semibold md:text-[2.75rem] lg:text-[3.25rem] ${dark ? "text-white" : "text-ink"}`}
+          className={`font-display ${eyebrow ? "mt-4" : ""} text-[2rem] leading-[1.05] font-semibold md:text-[2.75rem] lg:text-[3.25rem] ${dark ? "text-white" : "text-ink"}`}
         >
           {title}
         </h2>

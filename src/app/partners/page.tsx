@@ -7,8 +7,8 @@ import SectionHead from "@/components/SectionHead";
 import Button, { Arrow } from "@/components/Button";
 import Spectrum from "@/components/Spectrum";
 import WhyPartner from "@/components/WhyPartner";
-import { LogoTile, CompanyMarquee } from "@/components/Partners";
-import { ALL_PARTNERS, PARTNER_BENEFITS, SENIORITY, CONTACT, EVENT } from "@/lib/content";
+import { LogoTile } from "@/components/Partners";
+import { ALL_PARTNERS, PARTNER_BENEFITS, SENIORITY, CONTACT } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Partners",
@@ -65,7 +65,7 @@ export default function PartnersPage() {
         <section className="bg-surface py-16 md:py-24">
           <div className="container-x">
             <Reveal>
-              <SectionHead eyebrow="Past sponsors" title="Who supported the 4th edition" />
+              <SectionHead eyebrow="Past sponsors" title="Past Partners" />
             </Reveal>
             <Reveal className="mt-12">
               <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -80,35 +80,11 @@ export default function PartnersPage() {
           </div>
         </section>
 
-        <section className="bg-bg py-16 md:py-20">
-          <div className="container-x">
-            <Reveal>
-              <h2 className="font-display mb-6 text-[1.8rem] font-semibold text-ink md:text-[2.1rem]">Companies that attended in 2026</h2>
-              <CompanyMarquee />
-            </Reveal>
-          </div>
-        </section>
-
-        <section id="enquire" className="scroll-mt-20 bg-dark py-16 text-white md:py-24">
-          <div className="container-x grid gap-10 md:grid-cols-12 md:items-end">
-            <Reveal className="md:col-span-7">
-              <p className="eyebrow text-white/55">Partnership enquiries</p>
-              <h2 className="font-display mt-4 text-[2.4rem] leading-[1.02] font-semibold md:text-[3.2rem]">
-                Partnership slots for {EVENT.year} are open
-              </h2>
-              <p className="mt-4 max-w-lg text-[16.5px] leading-relaxed text-white/65">
-                Presenting, platinum, gold, logistics and networking partnerships are available. Tell us what you want from the day and we will
-                send the deck.
-              </p>
-            </Reveal>
-            <Reveal className="flex flex-col gap-3 md:col-span-5 md:items-end" delay={100}>
-              <Button href={mail} size="lg">
-                Email the partnerships team <Arrow />
-              </Button>
-              <a href={`tel:${CONTACT.phone.replace(/\s/g, "")}`} className="text-[15px] text-white/65 hover:text-white">
-                or call {CONTACT.phone}
-              </a>
-            </Reveal>
+        <section id="enquire" className="scroll-mt-20 bg-bg py-16 md:py-20">
+          <div className="container-x flex justify-center">
+            <Button href={mail} size="lg">
+              Enquire about partnering <Arrow />
+            </Button>
           </div>
         </section>
       </main>

@@ -17,7 +17,8 @@ export default function SpeakersPage() {
       <main>
         <PageHeader
           eyebrow={`${PAST.edition} · ${PAST.date}`}
-          title="Speakers"
+          title="Past Speakers"
+          highlightEyebrow
           lead={`${SPEAKERS.length} leaders from OEMs, Tier 1 suppliers, technology platforms and logistics providers spoke at ${PAST.venue}. Speakers for 2027 will be announced closer to the summit.`}
           image="/img/event/stage-procurement.jpg"
         />
