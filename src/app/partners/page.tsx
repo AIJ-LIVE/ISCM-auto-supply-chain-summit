@@ -6,9 +6,8 @@ import Reveal from "@/components/Reveal";
 import SectionHead from "@/components/SectionHead";
 import Button, { Arrow } from "@/components/Button";
 import Spectrum from "@/components/Spectrum";
-import WhyPartner from "@/components/WhyPartner";
 import { LogoTile } from "@/components/Partners";
-import { ALL_PARTNERS, PARTNER_BENEFITS, SENIORITY, CONTACT } from "@/lib/content";
+import { ALL_PARTNERS, PARTNER_BENEFITS, CONTACT } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Partners",
@@ -34,9 +33,6 @@ export default function PartnersPage() {
           </div>
         </PageHeader>
 
-        {/* Moved here from the home page */}
-        <WhyPartner />
-
         <section className="bg-surface py-16 md:py-24">
           <div className="container-x">
             <Reveal>
@@ -51,12 +47,6 @@ export default function PartnersPage() {
                 </Reveal>
               ))}
             </ul>
-            <Reveal className="mt-6 rounded-2xl border border-line bg-bg p-6 md:flex md:items-center md:justify-between md:gap-8 md:p-7">
-              <p className="text-[16px] text-ink-2">
-                <span className="font-semibold text-ink">{SENIORITY[0].value}% senior and {SENIORITY[1].value}% mid-level</span> delegates at the
-                4th edition, across 65+ automotive companies.
-              </p>
-            </Reveal>
           </div>
         </section>
 
@@ -80,7 +70,7 @@ export default function PartnersPage() {
           </div>
         </section>
 
-        <section id="enquire" className="scroll-mt-20 bg-bg py-16 md:py-20">
+        <section id="enquire" className="scroll-mt-20 bg-bg py-10 md:py-12">
           <div className="container-x flex justify-center">
             <Button href={mail} size="lg">
               Enquire about partnering <Arrow />
@@ -88,7 +78,7 @@ export default function PartnersPage() {
           </div>
         </section>
       </main>
-      <Footer />
+      <Footer flush />
     </>
   );
 }

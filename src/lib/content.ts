@@ -238,7 +238,7 @@ export const CHAMPIONS: { category: string; companies: string[] }[] = [
 
 export const WHY_PARTNER = {
   intro:
-    "Partnering puts your experts on stage and your brand in front of the people who run India's automotive supply chains — 51.2% senior and 40.2% mid-level delegates at the 4th edition.",
+    "Partnering puts your experts on stage and your brand in front of the people who run India's automotive supply chains.",
   cards: [
     {
       img: "/img/event/stage-decarbonisation.jpg",

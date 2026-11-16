@@ -16,9 +16,10 @@ const quick2 = [
   ["ISCM Forums", LINKS.iscm],
 ];
 
-export default function Footer() {
+// `flush` drops the gap above the footer for pages that end on a short CTA band.
+export default function Footer({ flush = false }: { flush?: boolean }) {
   return (
-    <footer className="mt-16 border-t border-line bg-surface md:mt-24">
+    <footer className={`border-t border-line bg-surface ${flush ? "" : "mt-16 md:mt-24"}`}>
       <div className="container-x py-14">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
