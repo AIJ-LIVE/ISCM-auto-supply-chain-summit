@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Sora } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 
 const inter = Inter({
@@ -31,7 +30,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en" className={`${inter.variable} ${display.variable} h-full`}>
       <body className="min-h-full flex flex-col">
         {children}
-        <Script src="https://www.aijugaad.co/feedback-widget.js" data-project="aijfb_nyS3WhqYQVsKIwD_8624OgU9s1srk3Jw" strategy="lazyOnload" />
       </body>
     </html>
   );
