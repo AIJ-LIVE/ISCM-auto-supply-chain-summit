@@ -94,6 +94,8 @@ export const NAV = [
 ];
 
 export const CONTACT = {
+  person: "Jesal Tanna",
+  designation: "Senior Director - ISCM Forums",
   phone: "+91 83696 46846",
   email: "jesal.tanna@iscmindia.net",
   company: "Institute of Supply Chain & Management Pvt. Ltd.",
