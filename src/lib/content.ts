@@ -494,11 +494,11 @@ export const ALL_PARTNERS: Partner[] = PARTNER_TIERS.flatMap((t) => t.partners);
 // Extra past sponsors from the client's "ISCM_Company_Official_Logo_Source_Directory.xlsx" (Nov 2026).
 // Logos taken from each company's official site (DB Schenker from Wikimedia Commons, as dbschenker.com
 // now redirects to DSV); white-on-dark wordmarks were recoloured dark for the white tiles.
-// Gemini Rental Equipments and Imtek India have no confirmed site/logo yet, so they show as name boxes.
+// Imtek India has no confirmed site/logo yet, so it shows as a name box.
 export const EXTRA_SPONSORS: { name: string; url: string; logo?: string }[] = [
   { name: "Prologis", url: "https://www.prologis.com/", logo: "prologis.png" },
   { name: "Smartlink", url: "https://www.smartlinktrans-freight.com/", logo: "smartlink.png" },
-  { name: "Gemini Rental Equipments", url: "" },
+  { name: "GEAR – Gemini Equipment And Rentals", url: "https://gear-india.com/", logo: "gear.png" },
   { name: "Freight Systems", url: "https://www.freightsystems.com/", logo: "freightsystems.png" },
   { name: "FreightFox", url: "https://www.freightfox.ai/", logo: "freightfox.png" },
   { name: "Oorjaa Tech", url: "https://oorjaa.tech/", logo: "oorjaa.png" },
