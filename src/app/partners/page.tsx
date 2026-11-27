@@ -23,7 +23,7 @@ export default function PartnersPage() {
         <PageHeader
           eyebrow="Partnerships"
           title="Partner with the summit"
-          image="/img/event/networking.jpg"
+          image="/img/hero/07.jpg"
         >
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="#enquire" size="lg">

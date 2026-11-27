@@ -24,7 +24,8 @@ export default function GalleryPage() {
           eyebrow={`${PAST.edition} · ${PAST.date}`}
           title="Glimpses 2026"
           lead={`Four panels, 40+ speakers and 145+ supply chain leaders at ${PAST.venue} — the day in pictures.`}
-          image="/img/event/audience.jpg"
+          image="/img/hero/01.jpg"
+          imagePosition="50% 62%"
         />
 
         {/* Moved here from the home page */}

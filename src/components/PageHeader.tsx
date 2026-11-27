@@ -9,12 +9,14 @@ type Props = {
   children?: ReactNode;
   /** Show the eyebrow as a bright accent pill instead of muted small caps. */
   highlightEyebrow?: boolean;
+  /** CSS object-position for the background photo (default keeps faces in frame). */
+  imagePosition?: string;
 };
 
-export default function PageHeader({ eyebrow, title, lead, image = "/img/event/stage-planning.jpg", children, highlightEyebrow }: Props) {
+export default function PageHeader({ eyebrow, title, lead, image = "/img/event/stage-planning.jpg", children, highlightEyebrow, imagePosition = "50% 28%" }: Props) {
   return (
     <section className="relative overflow-hidden bg-dark text-white">
-      <Image src={image} alt="" fill priority sizes="100vw" className="hero-photo" />
+      <Image src={image} alt="" fill priority sizes="100vw" className="hero-photo object-cover" style={{ objectPosition: imagePosition }} />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-r from-dark via-dark/90 to-dark/50" />
       <div className="container-x relative pb-14 pt-16 md:pb-20 md:pt-24">
         {highlightEyebrow ? (
