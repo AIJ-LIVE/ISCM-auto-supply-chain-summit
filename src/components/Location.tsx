@@ -15,7 +15,7 @@ export default function Location() {
             <p className="mt-4 max-w-md text-[15px] leading-relaxed text-ink-2">{EVENT.address}</p>
             <div className="mt-8 flex flex-wrap gap-2.5">
               <Button href={LINKS.register}>
-                Book Your Slot <Arrow />
+                Reserve Now <Arrow />
               </Button>
               <Button href={EVENT.mapUrl} variant="secondary">
                 Get Directions

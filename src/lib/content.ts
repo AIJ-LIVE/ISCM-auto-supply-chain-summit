@@ -16,8 +16,7 @@ export const EVENT = {
   mapUrl: "https://www.google.com/maps/place/Pune,+Maharashtra",
   organiser: "ISCM Forums",
   organiserFull: "Institute of Supply Chain Management",
-  tagline:
-    "Resilient sourcing, smarter logistics and a decarbonised value chain — India's automotive supply chain leaders, in one room for a day.",
+  theme: "Beyond Resilience: Architecting the Intelligent Auto Supply Chain",
 };
 
 export const PAST = {
@@ -116,20 +115,26 @@ export const SOCIALS = [
   { label: "Facebook", href: "#" },
 ];
 
+// Client's 2027 overview creative (Nov 2026); social impressions removed at their request.
 export const STATS = [
-  { value: 40, suffix: "+", label: "Speakers on stage" },
-  { value: 145, suffix: "+", label: "Supply chain leaders in the room" },
-  { value: 25, suffix: "", label: "Auto Supply Chain Champions" },
-  { value: 216762, suffix: "", label: "Social impressions" },
+  { value: 200, suffix: "+", label: "Senior Leaders" },
+  { value: 100, suffix: "+", label: "Leading Organisations" },
+  { value: 40, suffix: "+", label: "Distinguished Speakers" },
 ];
 
+// Overview copy supplied by the client (Nov 2026).
 export const WELCOME = {
   title: "India's automotive supply chain, in one room.",
-  paragraphs: [
-    "The Auto Supply Chain Summit from ISCM Forums is where industry leaders, innovators and experts converge to explore cutting-edge solutions and strategies shaping the future of automotive supply chains. The sector faces unprecedented challenges — from navigating global disruptions to transforming supply chain practices through digital innovation and sustainability.",
-    "Speakers share how they navigate fragmented supply chains, leverage advanced technologies and manage regulatory compliance in a rapidly evolving industry. Whether you're localising supply chains, boosting indigenous innovation or staying ahead of emission standards, this is a must-attend for automotive professionals in a competitive, transformative era.",
-    "This is a chance to be part of the most important meeting of the Indian automotive and logistics industry, at a time when organisations and service providers across the country are set to play an essential role in the industry's growth thrust.",
+  intro:
+    "The ISCM Auto Supply Chain Summit 2027 brings together CXOs, supply chain leaders and industry experts to explore what it takes to build intelligent, resilient and high-performing automotive supply chains in India. Through real-world insights, case studies and peer-to-peer engagement, the summit will focus on modern supply chain practices and proven solutions that deliver measurable business impact across the automotive value chain.",
+  focusLead: "This year's summit will provide a laser focus on how automakers and tier suppliers are actively redesigning operations to achieve:",
+  focus: [
+    "Multi-Tier Visibility in increasingly complex global networks.",
+    "Optimized Costs and enhanced operational efficiency.",
+    "A dramatic Reduction in Carbon Intensity across the value chain.",
   ],
+  outro:
+    "Join OEMs, component manufacturers, logistics providers, and digital innovators to share actionable strategies for balancing demand volatility with production efficiency while navigating critical challenges like semiconductor shortages and evolving policy reforms.",
   closing: "See you in Pune on 12 February 2027.",
 };
 
@@ -169,12 +174,12 @@ export const SPECTRUM = [
   },
 ];
 
-// The four panel themes (report, pp.2–5) — rendered as the "tracks" grid
+// The four 2027 panels (client's "Updated Agenda") — rendered as the "tracks" grid
 export const TRACKS: [string, string, string][] = [
-  ["Procurement Transformation: Resilient & Localized Sourcing", "globe", "/agenda"],
-  ["Logistics Reinvention: Smart, Robust & Agile Mobility", "network", "/agenda"],
-  ["Integrated Planning: Multi-Fuel & E-Mobility Transitions", "ev", "/agenda"],
-  ["Decarbonizing the Value Chain, Profitably", "recycle", "/agenda"],
+  ["Beyond Sourcing: Building Intelligent, Connected Supplier Ecosystems", "globe", "/agenda"],
+  ["From Planning to Autonomous Orchestration: Synchronizing the Automotive Value Chain", "cpu", "/agenda"],
+  ["The Intelligent Logistics Network: From Visibility to Predictive and Adaptive Execution", "network", "/agenda"],
+  ["Fireside Chat · Icons of Transformation: Inside India's High-Performance Automotive Supply Chains", "people", "/agenda"],
 ];
 
 // Who will attend (old site's function list) + attendee profile (report, p.7)
@@ -343,22 +348,23 @@ export const PANELS: Panel[] = [
   },
 ];
 
+// 2027 run of show — client's "Updated Agenda" doc (Nov 2026).
 export const AGENDA: { time: string; title: string; kind: "session" | "panel" | "break" | "partner" }[] = [
-  { time: "08:00 – 09:30", title: "Registration & breakfast", kind: "break" },
-  { time: "09:30 – 09:45", title: "Welcome address", kind: "session" },
-  { time: "09:45 – 10:10", title: "Theme address: Redefining supply chain success in the automotive ecosystem", kind: "session" },
-  { time: "10:10 – 11:10", title: "Panel 1 · Procurement Transformation: Resilient and localized sourcing for automotive growth", kind: "panel" },
-  { time: "11:10 – 11:30", title: "Partner talk", kind: "partner" },
-  { time: "11:30 – 11:50", title: "Tea break", kind: "break" },
-  { time: "11:50 – 12:50", title: "Panel 2 · Logistics Reinvention: Smart, robust and sustainable automotive mobility", kind: "panel" },
-  { time: "12:50 – 13:50", title: "Lunch", kind: "break" },
-  { time: "13:50 – 14:50", title: "Panel 3 · Integrated Supply Chain Planning: Powering multi-fuel and e-mobility transitions", kind: "panel" },
-  { time: "14:50 – 15:05", title: "Partner talk", kind: "partner" },
-  { time: "15:05 – 15:20", title: "Tea break", kind: "break" },
-  { time: "15:20 – 16:20", title: "Panel 4 · Strategies for decarbonizing the automotive value chain while driving profitability", kind: "panel" },
-  { time: "16:20 – 16:40", title: "Partner talk", kind: "partner" },
-  { time: "16:40 – 17:50", title: "ISCM Supply Chain Ranking & Awards", kind: "session" },
-  { time: "17:50 – 18:00", title: "Closing remarks & group photo", kind: "session" },
+  { time: "08:30 – 09:20", title: "Registration & breakfast", kind: "break" },
+  { time: "09:20 – 09:30", title: "Welcome address", kind: "session" },
+  { time: "09:30 – 10:30", title: "Panel 1 · Beyond Sourcing: Building Intelligent, Connected Supplier Ecosystems", kind: "panel" },
+  { time: "10:30 – 11:00", title: "Theme address: Beyond Resilience: Architecting the Intelligent Auto Supply Chain", kind: "session" },
+  { time: "11:00 – 11:20", title: "Partner talk – Presenting Partner", kind: "partner" },
+  { time: "11:20 – 11:45", title: "Tea break", kind: "break" },
+  { time: "11:45 – 12:45", title: "Panel 2 · From Planning to Autonomous Orchestration: Synchronizing the Automotive Value Chain", kind: "panel" },
+  { time: "12:45 – 13:00", title: "Partner talk – Platinum Partner", kind: "partner" },
+  { time: "13:00 – 14:00", title: "Lunch", kind: "break" },
+  { time: "14:00 – 15:00", title: "Panel 3 · The Intelligent Logistics Network: From Visibility to Predictive and Adaptive Execution", kind: "panel" },
+  { time: "15:00 – 15:15", title: "Partner talk – Platinum Partner", kind: "partner" },
+  { time: "15:15 – 15:45", title: "Tea break", kind: "break" },
+  { time: "15:45 – 16:45", title: "Panel 4 · Signature Best Practices Fireside Chat: Icons of Transformation: Inside India's High-Performance Automotive Supply Chains", kind: "panel" },
+  { time: "16:45 – 17:30", title: "Ranking & Awards", kind: "session" },
+  { time: "17:30 – 17:45", title: "Closing remarks & group photo", kind: "session" },
 ];
 
 export type Speaker = { name: string; org: string; img: string };
@@ -484,6 +490,33 @@ export const PARTNER_TIERS: { tier: string; partners: Partner[] }[] = [
 ];
 
 export const ALL_PARTNERS: Partner[] = PARTNER_TIERS.flatMap((t) => t.partners);
+
+// Extra past sponsors from the client's "ISCM_Company_Official_Logo_Source_Directory.xlsx" (Nov 2026).
+// No logo files yet, so the belt shows them as name boxes until each `logo` is added.
+// `url` is left empty where the sheet could not confirm an official site.
+export const EXTRA_SPONSORS: { name: string; url: string; logo?: string }[] = [
+  { name: "Prologis", url: "https://www.prologis.com/" },
+  { name: "Smartlink", url: "https://www.smartlinktrans-freight.com/" },
+  { name: "Gemini Rental Equipments", url: "" },
+  { name: "Freight Systems", url: "https://www.freightsystems.com/" },
+  { name: "FreightFox", url: "https://www.freightfox.ai/" },
+  { name: "Oorja Tech", url: "" },
+  { name: "Axestrack", url: "https://www.axestrack.com/" },
+  { name: "Imtek India", url: "" },
+  { name: "GRO Digital Platforms", url: "" },
+  { name: "IP Integrated Services", url: "https://www.ipispl.in/" },
+  { name: "Blue Yonder", url: "https://blueyonder.com/" },
+  { name: "MapmyIndia", url: "https://www.mapmyindia.com/" },
+  { name: "Syncron", url: "https://www.syncron.com/" },
+  { name: "Sumadhura Logistics Park", url: "https://sumadhuragroup.com/warehouses/chennai/sumadhura-industrial-and-logistics-park" },
+  { name: "Trezix", url: "https://trezix.io/" },
+  { name: "Colliers", url: "https://www.colliers.com/" },
+  { name: "DB Schenker", url: "https://www.dbschenker.com/" },
+  { name: "CJ Darcl Logistics", url: "https://cjdarcl.com/" },
+  { name: "Kemar Automation", url: "https://www.kemarautomation.in/" },
+];
+
+export const PAST_SPONSORS: { name: string; url: string; logo?: string }[] = [...ALL_PARTNERS, ...EXTRA_SPONSORS];
 
 export const PARTNER_BENEFITS = [
   { title: "Thought leadership", text: "Put your experts on stage in front of the people who set automotive supply chain strategy." },

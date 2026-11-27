@@ -110,7 +110,7 @@ export default function RecapPage() {
               </h2>
             </div>
             <Button href={LINKS.register} size="lg">
-              Book your slot <Arrow />
+              Reserve Now <Arrow />
             </Button>
           </div>
         </section>

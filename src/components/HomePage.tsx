@@ -24,7 +24,7 @@ export default function HomePage({ hero }: { hero: 1 | 2 }) {
       <Nav variant={hero === 2 ? "v2" : "default"} />
       <main>
         {hero === 2 ? <Hero2 /> : <Hero />}
-        <Stats caption="The 4th edition in numbers" />
+        <Stats caption="The summit at a glance" />
         <Welcome />
         <Tracks />
         <Attend />

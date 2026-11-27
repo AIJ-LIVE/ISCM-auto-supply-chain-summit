@@ -6,8 +6,8 @@ import Reveal from "@/components/Reveal";
 import SectionHead from "@/components/SectionHead";
 import Button, { Arrow } from "@/components/Button";
 import Spectrum from "@/components/Spectrum";
-import { LogoTile } from "@/components/Partners";
-import { ALL_PARTNERS, PARTNER_BENEFITS, CONTACT } from "@/lib/content";
+import { SponsorBelt } from "@/components/Partners";
+import { PARTNER_BENEFITS, CONTACT } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Partners",
@@ -57,16 +57,7 @@ export default function PartnersPage() {
               <SectionHead eyebrow="Past sponsors" title="Past Partners" />
             </Reveal>
             <Reveal className="mt-12">
-              {/* one auto-scrolling row (pauses on hover); the list is doubled for a seamless loop */}
-              <div className="marquee overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_6%,black_94%,transparent)]">
-                <ul className="marquee-track" style={{ ["--marquee-duration" as string]: "45s" }}>
-                  {[...ALL_PARTNERS, ...ALL_PARTNERS].map((p, i) => (
-                    <li key={`${p.name}-${i}`} className="shrink-0 pr-5" aria-hidden={i >= ALL_PARTNERS.length || undefined}>
-                      <LogoTile p={p} large />
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <SponsorBelt large />
             </Reveal>
           </div>
         </section>

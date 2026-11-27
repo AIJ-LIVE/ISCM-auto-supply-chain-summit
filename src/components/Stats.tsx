@@ -46,10 +46,10 @@ export default function Stats({ caption }: { caption?: string }) {
   return (
     <section id="stats" className="container-x py-10 md:py-16">
       {caption ? <p className="mb-4 text-[13px] font-medium text-muted">{caption}</p> : null}
-      <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-3xl border border-line bg-line sm:grid-cols-4">
+      <ul className="grid grid-cols-3 gap-px overflow-hidden rounded-3xl border border-line bg-line">
         {STATS.map((s) => (
-          <li key={s.label} className="bg-surface px-5 py-6 md:px-7 md:py-8">
-            <div className="font-display text-[2rem] leading-none font-semibold text-ink md:text-[2.5rem]">
+          <li key={s.label} className="bg-surface px-4 py-6 sm:px-5 md:px-7 md:py-8">
+            <div className="font-display text-[1.6rem] leading-none font-semibold text-ink sm:text-[2rem] md:text-[2.5rem]">
               <CountUp value={s.value} suffix={s.suffix} />
             </div>
             <div className="mt-2 text-[13px] text-muted">{s.label}</div>

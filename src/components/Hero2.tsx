@@ -44,9 +44,9 @@ export default function Hero2() {
             Summit <span className="text-accent">{EVENT.year}</span>
           </h1>
 
-          <p className="mt-5 max-w-[30ch] text-[1.2rem] leading-snug text-ink/90 italic md:text-[1.6rem]">
-            Redefining <span className="font-semibold text-accent">Supply Chain</span> Success for{" "}
-            <span className="font-semibold text-accent">India&rsquo;s</span> Automotive Ecosystem.
+          <p className="mt-5 max-w-[32ch] text-[1.2rem] leading-snug text-ink/90 italic md:text-[1.6rem]">
+            <span className="font-semibold text-accent">Beyond Resilience:</span> Architecting the{" "}
+            <span className="font-semibold text-accent">Intelligent</span> Auto Supply Chain
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-3 text-[13px] font-semibold uppercase tracking-[0.12em] text-ink md:text-[15px]">
@@ -63,7 +63,7 @@ export default function Hero2() {
               rel="noopener noreferrer"
               className="inline-flex h-12 items-center gap-2.5 rounded-lg bg-accent px-7 text-[15px] font-semibold text-white shadow-[0_10px_34px_-10px_rgba(30,155,255,0.85)] transition hover:-translate-y-px hover:brightness-110 md:h-14 md:px-9 md:text-[16px]"
             >
-              Book Your Slot <Arrow />
+              Reserve Now <Arrow />
             </a>
             <a
               href={LINKS.partner}

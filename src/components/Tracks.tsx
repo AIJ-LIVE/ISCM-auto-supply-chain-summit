@@ -111,7 +111,7 @@ export default function Tracks() {
 
       <Reveal delay={100}>
         <DayTimeline />
-        <p className="mt-3 text-[12.5px] text-muted">The run of show from the 4th edition — the 2027 programme will be published here.</p>
+        <p className="mt-3 text-[12.5px] text-muted">The run of show for 12 February 2027.</p>
       </Reveal>
     </section>
   );

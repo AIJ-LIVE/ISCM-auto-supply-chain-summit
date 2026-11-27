@@ -1,20 +1,43 @@
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 import Button, { Arrow } from "./Button";
-import { ALL_PARTNERS, COMPANIES, LINKS, type Partner } from "@/lib/content";
+import { COMPANIES, LINKS, PAST_SPONSORS } from "@/lib/content";
 
-export function LogoTile({ p, large }: { p: Partner; large?: boolean }) {
-  return (
-    <a
-      href={p.url}
-      target="_blank"
-      rel="noopener noreferrer"
-      title={p.name}
-      className={`logo-tile flex shrink-0 items-center justify-center rounded-2xl px-5 ${large ? "h-24 w-52" : "h-20 w-44"}`}
-    >
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/img/partners/${p.logo}`} alt={p.name} loading="lazy" className={`${large ? "max-h-14" : "max-h-12"} w-auto max-w-[80%] object-contain`} />
+type Tile = { name: string; url: string; logo?: string };
+
+// White logo box. Companies without a logo file yet show their name instead.
+export function LogoTile({ p, large }: { p: Tile; large?: boolean }) {
+  const box = `logo-tile flex shrink-0 items-center justify-center rounded-2xl px-5 ${large ? "h-24 w-52" : "h-20 w-44"}`;
+  const inner = p.logo ? (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img src={`/img/partners/${p.logo}`} alt={p.name} loading="lazy" className={`${large ? "max-h-14" : "max-h-12"} w-auto max-w-[80%] object-contain`} />
+  ) : (
+    <span className="font-display text-center text-[15px] leading-tight font-semibold text-[#121418]">{p.name}</span>
+  );
+  return p.url ? (
+    <a href={p.url} target="_blank" rel="noopener noreferrer" title={p.name} className={box}>
+      {inner}
     </a>
+  ) : (
+    <div title={p.name} className={box}>
+      {inner}
+    </div>
+  );
+}
+
+// Past sponsors as one auto-scrolling belt of logo boxes (pauses on hover).
+// The list is doubled so the loop is seamless; used on the home and partners pages.
+export function SponsorBelt({ large }: { large?: boolean }) {
+  return (
+    <div className="marquee overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_5%,black_95%,transparent)]">
+      <ul className="marquee-track" style={{ ["--marquee-duration" as string]: `${PAST_SPONSORS.length * 4.5}s` }}>
+        {[...PAST_SPONSORS, ...PAST_SPONSORS].map((p, i) => (
+          <li key={`${p.name}-${i}`} className="shrink-0 pr-4" aria-hidden={i >= PAST_SPONSORS.length || undefined}>
+            <LogoTile p={p} large={large} />
+          </li>
+        ))}
+      </ul>
+    </div>
   );
 }
 
@@ -73,11 +96,7 @@ export default function Partners() {
 
       <Reveal className="mt-12">
         <Group label="Past Sponsors">
-          <div className="flex flex-wrap gap-3">
-            {ALL_PARTNERS.map((p) => (
-              <LogoTile key={p.name} p={p} />
-            ))}
-          </div>
+          <SponsorBelt />
         </Group>
         <Group label="Past Participants">
           <CompanyMarquee />

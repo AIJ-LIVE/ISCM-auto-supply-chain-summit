@@ -62,7 +62,7 @@ export default function GalleryPage() {
             </div>
             <div className="flex shrink-0 flex-wrap gap-3">
               <Button href={LINKS.register} size="lg">
-                Book Your Slot <Arrow />
+                Reserve Now <Arrow />
               </Button>
             </div>
           </div>

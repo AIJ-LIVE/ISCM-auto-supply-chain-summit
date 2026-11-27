@@ -41,7 +41,7 @@ export default function Hero() {
         </h1>
 
         <p className="mt-5 max-w-2xl text-[15.5px] leading-relaxed text-ink-2 md:mt-6 md:text-[19px]">
-          Redefining supply chain success across India&rsquo;s automotive ecosystem.
+          {EVENT.theme}
         </p>
 
         <div className="mt-6 flex flex-wrap items-center justify-center gap-x-8 gap-y-2.5 text-[13px] font-semibold uppercase tracking-[0.22em] text-ink md:mt-7 md:text-[15px]">
@@ -62,7 +62,7 @@ export default function Hero() {
             rel="noopener noreferrer"
             className="inline-flex h-12 items-center gap-2 rounded-xl bg-accent px-7 text-[13.5px] font-bold uppercase tracking-[0.16em] text-bg transition hover:-translate-y-px hover:brightness-110 md:h-14 md:px-9 md:text-[14.5px]"
           >
-            Book Your Slot <Arrow />
+            Reserve Now <Arrow />
           </a>
           <a
             href={LINKS.partner}

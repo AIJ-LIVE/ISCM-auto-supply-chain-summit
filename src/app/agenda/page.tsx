@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import PageHeader from "@/components/PageHeader";
 import Reveal from "@/components/Reveal";
 import CalendarCta from "@/components/CalendarCta";
-import { AGENDA, EVENT, PAST } from "@/lib/content";
+import { AGENDA, EVENT } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Agenda",
@@ -21,7 +21,7 @@ export default function AgendaPage() {
         <PageHeader
           eyebrow={`${EVENT.date} · ${EVENT.city}`}
           title="Agenda"
-          lead={`The ${EVENT.edition.toLowerCase()} programme is being finalised. Below is the run of show from the ${PAST.edition.toLowerCase()} (${PAST.date}), the one-day format the summit follows.`}
+          lead={`The run of show for the ${EVENT.edition.toLowerCase()}: theme address, four panels, partner talks and the Ranking & Awards, in one day.`}
         />
 
         <section className="bg-bg py-16 md:py-24">
@@ -33,11 +33,11 @@ export default function AgendaPage() {
                   One day, four panels, one ranking
                 </h2>
                 <p className="mt-4 text-[16px] leading-relaxed text-ink-2">
-                  Doors open at 8:00 for registration and breakfast. Sessions run from 9:30 and close with the ISCM Supply Chain Ranking &
-                  Awards and a group photo at 18:00.
+                  Doors open at 8:30 for registration and breakfast. Sessions run from 9:20 and close with the Ranking & Awards and a group
+                  photo at 17:45.
                 </p>
                 <p className="mt-6 rounded-xl border border-line bg-surface px-4 py-3 text-[14.5px] text-ink-2">
-                  Times are shown in IST and reflect the 2026 edition. The 2027 schedule will be published here.
+                  All times are in IST. The schedule may change slightly before the day.
                 </p>
               </div>
             </Reveal>
@@ -54,7 +54,7 @@ export default function AgendaPage() {
                     <time className="font-display tabular text-[1.15rem] font-semibold text-ink">{a.time}</time>
                     <div>
                       <span
-                        className={`text-[12px] font-semibold uppercase tracking-[0.14em] ${a.kind === "panel" ? "text-red" : "text-muted"}`}
+                        className={`text-[12px] font-semibold uppercase tracking-[0.14em] ${a.kind === "panel" ? "text-accent" : "text-muted"}`}
                       >
                         {TAG[a.kind]}
                       </span>

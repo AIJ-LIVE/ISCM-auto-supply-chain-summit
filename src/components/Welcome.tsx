@@ -7,7 +7,7 @@ export default function Welcome() {
     <section id="about" className="container-x scroll-mt-20 py-16 md:py-24">
       <div className="grid gap-10 lg:grid-cols-12">
         <Reveal className="lg:col-span-5">
-          <p className="eyebrow">Welcome to the {EVENT.edition}</p>
+          <p className="eyebrow">Overview</p>
           <h2 className="font-display mt-4 text-[2rem] leading-[1.08] font-semibold text-ink md:text-[2.6rem]">
             {WELCOME.title}
           </h2>
@@ -29,9 +29,19 @@ export default function Welcome() {
         </Reveal>
         <Reveal className="lg:col-span-6 lg:col-start-7" delay={120}>
           <div className="space-y-5 text-[15px] leading-[1.75] text-ink-2 md:text-[16px]">
-            {WELCOME.paragraphs.map((p) => (
-              <p key={p.slice(0, 24)}>{p}</p>
-            ))}
+            <p>{WELCOME.intro}</p>
+            <div>
+              <p>{WELCOME.focusLead}</p>
+              <ul className="mt-3 space-y-2">
+                {WELCOME.focus.map((f) => (
+                  <li key={f} className="flex gap-3">
+                    <span className="mt-[0.7em] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                    <span className="text-ink">{f}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <p>{WELCOME.outro}</p>
             <p className="font-display text-xl font-medium text-ink md:text-2xl">{WELCOME.closing}</p>
           </div>
         </Reveal>
