@@ -492,28 +492,29 @@ export const PARTNER_TIERS: { tier: string; partners: Partner[] }[] = [
 export const ALL_PARTNERS: Partner[] = PARTNER_TIERS.flatMap((t) => t.partners);
 
 // Extra past sponsors from the client's "ISCM_Company_Official_Logo_Source_Directory.xlsx" (Nov 2026).
-// No logo files yet, so the belt shows them as name boxes until each `logo` is added.
-// `url` is left empty where the sheet could not confirm an official site.
+// Logos taken from each company's official site (DB Schenker from Wikimedia Commons, as dbschenker.com
+// now redirects to DSV); white-on-dark wordmarks were recoloured dark for the white tiles.
+// Gemini Rental Equipments and Imtek India have no confirmed site/logo yet, so they show as name boxes.
 export const EXTRA_SPONSORS: { name: string; url: string; logo?: string }[] = [
-  { name: "Prologis", url: "https://www.prologis.com/" },
-  { name: "Smartlink", url: "https://www.smartlinktrans-freight.com/" },
+  { name: "Prologis", url: "https://www.prologis.com/", logo: "prologis.png" },
+  { name: "Smartlink", url: "https://www.smartlinktrans-freight.com/", logo: "smartlink.png" },
   { name: "Gemini Rental Equipments", url: "" },
-  { name: "Freight Systems", url: "https://www.freightsystems.com/" },
-  { name: "FreightFox", url: "https://www.freightfox.ai/" },
-  { name: "Oorja Tech", url: "" },
-  { name: "Axestrack", url: "https://www.axestrack.com/" },
+  { name: "Freight Systems", url: "https://www.freightsystems.com/", logo: "freightsystems.png" },
+  { name: "FreightFox", url: "https://www.freightfox.ai/", logo: "freightfox.png" },
+  { name: "Oorjaa Tech", url: "https://oorjaa.tech/", logo: "oorjaa.png" },
+  { name: "Axestrack", url: "https://www.axestrack.com/", logo: "axestrack.png" },
   { name: "Imtek India", url: "" },
-  { name: "GRO Digital Platforms", url: "" },
-  { name: "IP Integrated Services", url: "https://www.ipispl.in/" },
-  { name: "Blue Yonder", url: "https://blueyonder.com/" },
-  { name: "MapmyIndia", url: "https://www.mapmyindia.com/" },
-  { name: "Syncron", url: "https://www.syncron.com/" },
-  { name: "Sumadhura Logistics Park", url: "https://sumadhuragroup.com/warehouses/chennai/sumadhura-industrial-and-logistics-park" },
-  { name: "Trezix", url: "https://trezix.io/" },
-  { name: "Colliers", url: "https://www.colliers.com/" },
-  { name: "DB Schenker", url: "https://www.dbschenker.com/" },
-  { name: "CJ Darcl Logistics", url: "https://cjdarcl.com/" },
-  { name: "Kemar Automation", url: "https://www.kemarautomation.in/" },
+  { name: "GRO Digital Platforms", url: "https://www.letsgro.co/", logo: "gro.png" },
+  { name: "IP Integrated Services", url: "https://www.ipispl.in/", logo: "ipispl.png" },
+  { name: "Blue Yonder", url: "https://blueyonder.com/", logo: "blueyonder.png" },
+  { name: "MapmyIndia", url: "https://www.mapmyindia.com/", logo: "mapmyindia.png" },
+  { name: "Syncron", url: "https://www.syncron.com/", logo: "syncron.png" },
+  { name: "Sumadhura Logistics Park", url: "https://sumadhuragroup.com/warehouses/chennai/sumadhura-industrial-and-logistics-park", logo: "sumadhura.png" },
+  { name: "Trezix", url: "https://trezix.io/", logo: "trezix.png" },
+  { name: "Colliers", url: "https://www.colliers.com/", logo: "colliers.png" },
+  { name: "DB Schenker", url: "https://www.dbschenker.com/", logo: "dbschenker.png" },
+  { name: "CJ Darcl Logistics", url: "https://cjdarcl.com/", logo: "cjdarcl.png" },
+  { name: "Kemar Automation", url: "https://www.kemarautomation.in/", logo: "kemar.png" },
 ];
 
 export const PAST_SPONSORS: { name: string; url: string; logo?: string }[] = [...ALL_PARTNERS, ...EXTRA_SPONSORS];
