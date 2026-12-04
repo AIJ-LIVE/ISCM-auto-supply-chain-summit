@@ -7,6 +7,7 @@ const quick1 = [
   ["Agenda", LINKS.agenda],
   ["Speakers", LINKS.speakers],
   ["Our Partners", LINKS.partner],
+  ["Rankings 2027", "/rankings"],
 ];
 const quick2 = [
   ...(SHOW_CHAMPIONS ? [["Champions", "/#champions"]] : []),

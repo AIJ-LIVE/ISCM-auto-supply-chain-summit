@@ -7,9 +7,9 @@ import { EVENT } from "@/lib/content";
 const MIN_SHOW = 2300; // long enough for the photos and title to land and be read
 const MAX_WAIT = 4800; // never hold the visitor longer than this on a slow load
 const EXIT_MS = 1300; // curtain + trailing layer
-const PHOTOS = ["/img/intro/edition4-3.jpg", "/img/intro/edition4-2.jpg", "/img/intro/edition4-4.jpg", "/img/intro/edition4-1.jpg"];
+const PHOTOS = ["/img/intro/edition4-3.jpg", "/img/intro/edition4-2.jpg", "/img/intro/edition4-4.jpg", "/img/intro/edition4-1.jpg", "/img/intro/edition4-5.jpg"];
 
-// Minimal dark intro: four photos from the last edition rise in one after
+// Minimal dark intro: five photos from the last edition rise in one after
 // another, then the summit name in white. Once the page has loaded (or MAX_WAIT
 // passes) the dark panel lifts away to reveal the hero. It is server-rendered
 // visible so the hero never flashes first, and a CSS failsafe hides it after

@@ -492,7 +492,8 @@ html:has(.intro) {
 }
 .intro-photo {
   display: block;
-  width: clamp(62px, 17vw, 150px);
+  /* five tiles must fit one row on a 375px phone and stay 150px on laptops */
+  width: clamp(52px, 15.5vw, 150px);
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border-radius: 14px;
@@ -502,6 +503,22 @@ html:has(.intro) {
 }
 .intro-photo:nth-child(even) {
   margin-top: clamp(14px, 2.4vw, 30px);
+}
+/* phones: five tiles in two rows (3 + 2) so each photo stays large enough to read */
+@media (max-width: 640px) {
+  .intro-photos {
+    flex-wrap: wrap;
+    max-width: 92vw;
+    margin-left: auto;
+    margin-right: auto;
+    row-gap: 10px;
+  }
+  .intro-photo {
+    width: 27vw;
+  }
+  .intro-photo:nth-child(even) {
+    margin-top: 0;
+  }
 }
 .intro-photo img {
   display: block;

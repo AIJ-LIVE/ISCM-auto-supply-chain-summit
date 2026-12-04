@@ -7,6 +7,7 @@ const TOPICS = [
   { value: "delegate", label: "Attending as a delegate" },
   { value: "partner", label: "Partnership / Sponsorship" },
   { value: "speaking", label: "Speaking opportunity" },
+  { value: "rankings", label: "Rankings 2027 participation" },
 ];
 
 const field =

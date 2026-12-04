@@ -11,6 +11,7 @@ const V2_LINKS = [
   { label: "Agenda", href: "/agenda" },
   { label: "Speakers", href: "/speakers" },
   { label: "Our Partners", href: "/partners" },
+  { label: "Rankings", href: "/rankings" },
   { label: "Contact Us", href: "/contact" },
 ];
 
