@@ -24,7 +24,7 @@ export default function PageHeader({ eyebrow, title, lead, image = "/img/event/s
           <Image src={image} alt="" fill priority sizes="100vw" className="hero-photo object-cover" style={{ objectPosition: imagePosition }} />
           {overlay === "soft" ? (
             <>
-              <div aria-hidden className="absolute inset-0 bg-dark/65 md:hidden" />
+              <div aria-hidden className="absolute inset-0 bg-dark/72 md:hidden" />
               <div
                 aria-hidden
                 className="absolute inset-0 hidden md:block"

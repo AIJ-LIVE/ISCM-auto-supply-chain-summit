@@ -19,7 +19,7 @@ export default function Welcome() {
             <div className="flex items-center justify-between gap-3 px-5 py-4">
               <div>
                 <p className="text-[13px] font-semibold text-ink">{EVENT.edition}</p>
-                <p className="text-[12px] text-muted">{EVENT.dates} · Pune, India</p>
+                <p className="text-[12px] text-muted">{EVENT.dates} · {EVENT.venue}</p>
               </div>
               <span className="font-display shrink-0 rounded-full bg-ink px-3 py-1 text-[12px] font-semibold text-bg">
                 By <span className="text-magenta">ISCM</span> Forums

@@ -39,7 +39,7 @@ export const AUTO_RANKING: RankingContent = {
   title: "Automotive Supply Chain Rankings 2027",
   tagline: "Benchmarking the Supply Chains Driving India's Automotive Advantage",
   lead: "Recognising India's most competitive, resilient, innovative and future-ready automotive supply chains.",
-  heroImage: "/img/hero2/desktop.jpg",
+  heroImage: "/img/heroes/rankings-tyre-wide.jpg",
   about: {
     title: "Identifying India's Best Automotive Supply Chains",
     paragraphs: [

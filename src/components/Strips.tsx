@@ -1,7 +1,7 @@
 const LINE_A = [
   "India's definitive auto supply chain summit",
   "12 February 2027",
-  "Pune, Maharashtra",
+  "Novotel Viman Nagar, Pune",
   "5th Edition",
   "By ISCM Forums",
 ];

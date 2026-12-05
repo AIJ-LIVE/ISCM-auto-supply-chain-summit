@@ -9,11 +9,11 @@ export const EVENT = {
   dates: "12 February 2027",
   dateShort: "12 Feb 2027",
   start: "2027-02-12T08:00:00+05:30",
-  time: "08:00 – 18:00 IST",
+  time: "08:30 – 17:45 IST",
   city: "Pune",
-  venue: "Pune, Maharashtra",
-  address: "Venue to be announced. The 4th edition was hosted at Hotel Novotel, Pune.",
-  mapUrl: "https://www.google.com/maps/place/Pune,+Maharashtra",
+  venue: "Novotel Viman Nagar, Pune",
+  address: "Novotel, Viman Nagar, Pune, Maharashtra.",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=Novotel+Viman+Nagar+Pune",
   organiser: "ISCM Forums",
   organiserFull: "Institute of Supply Chain Management",
   theme: "Beyond Resilience: Architecting the Intelligent Auto Supply Chain",
@@ -39,7 +39,7 @@ export const LINKS = {
   gallery: "/gallery",
   iscm: "https://iscmforums.com/",
   calendar:
-    "https://calendar.google.com/calendar/render?action=TEMPLATE&text=5th%20Auto%20Supply%20Chain%20Summit%202027&dates=20270212T023000Z/20270212T123000Z&location=Pune%2C%20India&details=ISCM%20Forums%20%E2%80%94%20www.autosupplychainsummit.com",
+    "https://calendar.google.com/calendar/render?action=TEMPLATE&text=5th%20Auto%20Supply%20Chain%20Summit%202027&dates=20270212T030000Z/20270212T121500Z&location=Novotel%20Viman%20Nagar%2C%20Pune&details=ISCM%20Forums%20%E2%80%94%20www.autosupplychainsummit.com",
 };
 
 // The "ISCM Supply Chain Ranking / Auto Supply Chain Champions" section is hidden

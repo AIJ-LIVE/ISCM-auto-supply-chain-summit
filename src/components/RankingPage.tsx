@@ -66,7 +66,8 @@ export default function RankingPage({ data }: { data: RankingContent }) {
             </>
           }
           image={data.heroImage}
-          imagePosition="70% 50%"
+          imagePosition="88% 45%"
+          overlay="soft"
         >
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href={PARTICIPATE} size="lg">
