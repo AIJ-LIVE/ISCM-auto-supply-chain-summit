@@ -21,7 +21,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
           eyebrow="Contact"
           title="Let's talk"
           lead={`Questions about attending, speaking or partnering at the ${EVENT.edition.toLowerCase()}? The ISCM Forums team is happy to help.`}
-          image="/img/hero/03.jpg"
+          image={null}
         />
 
         <section id="enquiry" className="scroll-mt-20 bg-bg py-16 md:py-24">

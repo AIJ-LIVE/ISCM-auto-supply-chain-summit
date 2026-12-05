@@ -21,6 +21,7 @@ export default function AgendaPage() {
         <PageHeader
           eyebrow={`${EVENT.date} · ${EVENT.city}`}
           title="Agenda"
+          image={null}
           lead={`The run of show for the ${EVENT.edition.toLowerCase()}: theme address, four panels, partner talks and the Ranking & Awards, in one day.`}
         />
 
