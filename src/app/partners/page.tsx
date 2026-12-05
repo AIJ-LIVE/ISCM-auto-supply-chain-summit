@@ -23,7 +23,9 @@ export default function PartnersPage() {
         <PageHeader
           eyebrow="Partnerships"
           title="Partner with the summit"
-          image="/img/hero/07.jpg"
+          image="/img/heroes/partners-gears.jpg"
+          imagePosition="62% 35%"
+          overlay="soft"
         >
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="#enquire" size="lg">

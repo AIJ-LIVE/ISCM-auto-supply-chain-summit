@@ -20,7 +20,7 @@ export default function SpeakersPage() {
           title="Past Speakers"
           highlightEyebrow
           lead={`${SPEAKERS.length} leaders from OEMs, Tier 1 suppliers, technology platforms and logistics providers spoke at ${PAST.venue}. Speakers for 2027 will be announced closer to the summit.`}
-          image="/img/event/stage-procurement.jpg"
+          image={null}
         />
 
         <section className="bg-bg py-16 md:py-24">
