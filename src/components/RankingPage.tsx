@@ -241,17 +241,32 @@ export default function RankingPage({ data }: { data: RankingContent }) {
             />
           </Reveal>
           {pastChampions.verified ? (
-            <div className="mt-12 grid gap-4 md:grid-cols-2">
+            <div className="mt-12 gap-4 md:columns-2">
               {pastChampions.groups.map((g) => (
-                <Reveal key={g.category} className="rounded-2xl border border-line bg-surface p-6">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-accent">{g.category}</p>
-                  <ul className="mt-4 flex flex-wrap gap-2">
-                    {g.companies.map((c) => (
-                      <li key={c} className="rounded-full border border-line-strong px-3.5 py-1.5 text-[14px] font-medium text-ink">
-                        {c}
+                <Reveal key={g.category} className="mb-4 break-inside-avoid rounded-2xl border border-line bg-surface p-6">
+                  <div className="flex items-center justify-between gap-3">
+                    <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-accent">{g.category}</p>
+                    {g.ranked ? <span className="text-[12px] font-medium uppercase tracking-[0.14em] text-muted">Rank</span> : null}
+                  </div>
+                  <ol className="mt-4 divide-y divide-line">
+                    {g.companies.map((c, i) => (
+                      <li key={c} className="flex items-center gap-3.5 py-2.5">
+                        {g.ranked ? (
+                          <span
+                            className={`font-display flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[14px] font-semibold ${
+                              i === 0 ? "bg-accent text-bg" : "bg-accent/15 text-accent"
+                            }`}
+                          >
+                            {i + 1}
+                          </span>
+                        ) : (
+                          <span className="mx-[13px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden />
+                        )}
+                        <span className={`text-[15px] leading-snug ${g.ranked && i === 0 ? "font-semibold text-ink" : "text-ink"}`}>{c}</span>
+                        {g.ranked && i === 0 ? <BsTrophyFill className="ml-auto h-4 w-4 shrink-0 text-accent" aria-label="Rank 1" /> : null}
                       </li>
                     ))}
-                  </ul>
+                  </ol>
                 </Reveal>
               ))}
             </div>

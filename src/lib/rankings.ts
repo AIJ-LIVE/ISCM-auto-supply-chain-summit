@@ -24,10 +24,10 @@ export type RankingContent = {
     text: string;
     linkLabel: string;
     href: string;
-    // Company names from the proposal. The proposal asks ISCM to verify each company, category
-    // and logo permission against iscmranking.com first, so they stay hidden until `verified` is true.
+    // Set to false to hide the company list (e.g. while a new year's results are being verified).
     verified: boolean;
-    groups: { category: string; companies: string[] }[];
+    // `ranked` groups list companies in rank order (rank 1 first); unranked groups are shown as a list.
+    groups: { category: string; ranked: boolean; companies: string[] }[];
   };
   closing: { title: string; text: string };
   initiative: { text: string; href: string; label: string };
@@ -125,12 +125,43 @@ export const AUTO_RANKING: RankingContent = {
     text: "Explore the automotive enterprises recognised through previous editions of the ISCM India Supply Chain Rankings. Discover the organisations setting new benchmarks in supply chain excellence.",
     linkLabel: "Explore Past Rankings",
     href: "https://iscmranking.com/",
-    verified: false,
+    verified: true,
+    // Official list sent by ISCM Forums (email, Dec 2026).
     groups: [
-      { category: "Top 30 Supply Chain Champions", companies: ["Maruti Suzuki", "Ashok Leyland", "Bajaj Auto", "CEAT", "Tata AutoComp", "Ather Energy"] },
-      { category: "Sectoral Champions", companies: ["Mahindra & Mahindra", "TVS Motor", "Ola Electric", "Gabriel India", "Apollo Tyres"] },
-      { category: "Functional Champions", companies: ["Hero MotoCorp", "Schaeffler India"] },
-      { category: "Mid-sized Outperformers", companies: ["NDR Auto Components", "Autoline Industries", "Rane Brake Lining", "GNA Axles"] },
+      {
+        category: "Automobile Manufacturers",
+        ranked: true,
+        companies: ["Maruti Suzuki India Limited", "Ashok Leyland Ltd.", "Mahindra & Mahindra Limited", "Force Motors Limited", "Eicher Motors"],
+      },
+      {
+        category: "Auto Ancillary (Large Companies)",
+        ranked: true,
+        companies: [
+          "Schaeffler India Limited",
+          "Shriram Pistons & Rings Limited",
+          "Exide Industries Ltd.",
+          "Bharat Forge Ltd.",
+          "Gabriel India Limited",
+          "Pricol Ltd.",
+          "Sandhar Technologies Limited",
+          "Craftsman Automation Limited",
+          "JBM Auto Ltd.",
+          "Amara Raja Energy & Mobility Ltd.",
+        ],
+      },
+      { category: "Tyre Manufacturers", ranked: true, companies: ["CEAT Limited", "Apollo Tyres Ltd.", "Goodyear India Ltd.", "JK Tyre & Industries Ltd."] },
+      { category: "Two Wheeler Manufacturer", ranked: false, companies: ["Hero MotoCorp Limited"] },
+      {
+        category: "Mid-Sized Companies",
+        ranked: false,
+        companies: [
+          "Autoline Industries Limited",
+          "Automotive Stampings and Assemblies Limited",
+          "Lumax Auto Technology Limited",
+          "Precision Camshafts Ltd.",
+          "Suprajit Engineering Limited",
+        ],
+      },
     ],
   },
   closing: {
