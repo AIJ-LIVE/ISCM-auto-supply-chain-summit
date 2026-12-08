@@ -69,6 +69,9 @@ export default function RankingPage({ data }: { data: RankingContent }) {
           imagePosition="88% 45%"
           overlay="soft"
         >
+          {/* ISCM Supply Chain Ranking mark, as on the SCM Chem ranking page */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/img/ranking-logo-white.png" alt="ISCM Supply Chain Ranking" className="mt-8 h-20 w-auto md:h-24" />
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href={PARTICIPATE} size="lg">
               Participate in the Rankings <Arrow />
