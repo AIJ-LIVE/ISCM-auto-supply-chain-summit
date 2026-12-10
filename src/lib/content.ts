@@ -26,7 +26,7 @@ export const PAST = {
 };
 
 export const LINKS = {
-  register: "https://docs.google.com/forms/d/e/1FAIpQLSeJ5ttLzpLJN7ZPzbLAvQ91F_7-eUri_sx14FPa7MJnNPGJDg/viewform",
+  register: "https://forms.gle/ZmgdJAFL1AB1yzE46", // registration Google Form from the client (Dec 2026)
   partner: "/partners",
   enquire: "/partners#enquire",
   report: "/contact?topic=report#enquiry",
@@ -155,17 +155,17 @@ export const SPECTRUM = [
   {
     title: "Conference",
     icon: "comments",
-    items: ["Theme address", "Four panel discussions", "Partner talks between panels", "Exclusive 1:1 conversations"],
+    items: ["Theme address", "Four panel discussions", "Partner talks between panels", "CEO fireside chat"],
   },
   {
     title: "Recognition",
     icon: "trophy",
-    items: ["ISCM Supply Chain Ranking", "Auto Supply Chain Champions", "Awards across six categories"],
+    items: ["ISCM Auto Supply Chain Champions", "ISCM Auto Leadership Awards"],
   },
   {
     title: "Networking",
     icon: "handshake",
-    items: ["Registration & breakfast", "Networking lunch and tea breaks", "145+ supply chain leaders", "Closing group photo"],
+    items: ["Registration & breakfast", "Networking lunch and tea breaks", "200+ supply chain leaders"],
   },
   {
     title: "Partnership",
@@ -519,11 +519,33 @@ export const EXTRA_SPONSORS: { name: string; url: string; logo?: string }[] = [
 
 export const PAST_SPONSORS: { name: string; url: string; logo?: string }[] = [...ALL_PARTNERS, ...EXTRA_SPONSORS];
 
+// "Why Partner?" from the 5th Auto SCM Brochure 2027, page 4 (client, Dec 2026).
+export const WHY_PARTNER_PAGE = {
+  intro: "The summit is structured to deliver high-impact insights and unparalleled networking opportunities to help you:",
+  tagline: ["Your brand. Their priorities. One room.", "Connect. Influence. Engage. Grow."],
+};
+
 export const PARTNER_BENEFITS = [
-  { title: "Thought leadership", text: "Put your experts on stage in front of the people who set automotive supply chain strategy." },
-  { title: "Relationships", text: "Meet procurement, logistics and planning heads from OEMs and Tier 1s in a focused, single-day room." },
-  { title: "Qualified leads", text: "Generate tangible business leads and grow your contact base across the value chain." },
-  { title: "Brand visibility", text: "Stage, print and social branding before, during and after the summit." },
+  {
+    label: "Reach",
+    title: "Get in the Right Room",
+    text: "Connect with CXOs, VPs, GMs and functional heads across automotive, auto components and logistics.",
+  },
+  {
+    label: "Relevance",
+    title: "Align With Real Business Priorities",
+    text: "Put your solution into conversations around AI, procurement, planning, visibility, logistics and transformation.",
+  },
+  {
+    label: "Influence",
+    title: "Lead the Conversation",
+    text: "Use speaking and panel opportunities to showcase expertise, insights and real-world solutions.",
+  },
+  {
+    label: "Engage",
+    title: "Turn Visibility Into Conversations",
+    text: "Create meaningful interactions with organisations evaluating the next generation of technology, logistics and supply-chain solutions.",
+  },
 ];
 
 // Companies that attended the 4th edition (report, p.8), de-duplicated
