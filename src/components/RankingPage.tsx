@@ -66,7 +66,7 @@ export default function RankingPage({ data }: { data: RankingContent }) {
             </>
           }
           image={data.heroImage}
-          imagePosition="88% 45%"
+          imagePosition="100% 45%"
           overlay="soft"
         >
           {/* ISCM Supply Chain Ranking mark, as on the SCM Chem ranking page */}
